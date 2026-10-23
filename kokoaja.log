@@ -1,107 +1,107 @@
-13:35:47.058 [main] DEBUG org.apache.jena.riot.system.stream.JenaIOEnvironment -- Failed to find configuration: location-mapping.ttl;location-mapping.rdf;etc/location-mapping.rdf;etc/location-mapping.ttl
-13:35:47.143 [main] DEBUG org.apache.jena.info -- System architecture: 64 bit
-13:35:47.161 [main] DEBUG org.apache.jena.dboe.System -- System architecture: 64 bit
+11:02:35.445 [main] DEBUG org.apache.jena.riot.system.stream.JenaIOEnvironment -- Failed to find configuration: location-mapping.ttl;location-mapping.rdf;etc/location-mapping.rdf;etc/location-mapping.ttl
+11:02:35.565 [main] DEBUG org.apache.jena.info -- System architecture: 64 bit
+11:02:35.584 [main] DEBUG org.apache.jena.dboe.System -- System architecture: 64 bit
 Luetaan URI-vastaavuudet tiedostosta kokoUriVastaavuudet.txt
 luetaan malli sisään.
-13:35:47.443 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/yso/yso-skos.ttl
-13:35:47.448 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/yso/yso-skos.ttl (LocatorFile)
+11:02:36.090 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/yso/yso-skos.ttl
+11:02:36.094 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/yso/yso-skos.ttl (LocatorFile)
 malli luettu sisään.
 Luetaan ../Finto-data/vocabularies/muso/muso-tynkäraato.ttl
 luetaan malli sisään.
-13:35:50.539 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/muso/muso-tynkäraato.ttl
-13:35:50.539 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/muso/muso-tynkäraato.ttl (LocatorFile)
+11:02:43.964 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/muso/muso-tynkäraato.ttl
+11:02:43.964 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/muso/muso-tynkäraato.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 0 http://www.yso.fi/onto/muso-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/soto/soto-skos.ttl
 luetaan malli sisään.
-13:35:50.568 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/soto/soto-skos.ttl
-13:35:50.568 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/soto/soto-skos.ttl (LocatorFile)
+11:02:44.250 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/soto/soto-skos.ttl
+11:02:44.251 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/soto/soto-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 2389 http://www.yso.fi/onto/soto-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/tsr/tsr-skos.ttl
 luetaan malli sisään.
-13:35:51.390 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/tsr/tsr-skos.ttl
-13:35:51.390 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/tsr/tsr-skos.ttl (LocatorFile)
+11:02:46.342 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/tsr/tsr-skos.ttl
+11:02:46.342 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/tsr/tsr-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 5103 http://www.yso.fi/onto/tsr-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/maotao/maotao-skos.ttl
 luetaan malli sisään.
-13:35:52.853 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/maotao/maotao-skos.ttl
-13:35:52.854 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/maotao/maotao-skos.ttl (LocatorFile)
+11:02:49.558 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/maotao/maotao-skos.ttl
+11:02:49.558 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/maotao/maotao-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 11462 http://www.yso.fi/onto/mao-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/kito/kito-skos.ttl
 luetaan malli sisään.
-13:35:54.854 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kito/kito-skos.ttl
-13:35:54.854 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kito/kito-skos.ttl (LocatorFile)
+11:02:54.429 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kito/kito-skos.ttl
+11:02:54.430 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kito/kito-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 847 http://www.yso.fi/onto/kito-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/kauno/kauno-skos.ttl
 luetaan malli sisään.
-13:35:55.399 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kauno/kauno-skos.ttl
-13:35:55.399 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kauno/kauno-skos.ttl (LocatorFile)
+11:02:56.561 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kauno/kauno-skos.ttl
+11:02:56.562 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kauno/kauno-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 6061 http://www.yso.fi/onto/kauno-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/kto/kto-skos.ttl
 luetaan malli sisään.
-13:35:57.355 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kto/kto-skos.ttl
-13:35:57.355 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kto/kto-skos.ttl (LocatorFile)
+11:03:05.213 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kto/kto-skos.ttl
+11:03:05.213 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kto/kto-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 953 http://www.yso.fi/onto/kto-meta/Concept -tyyppistä resurssia.
 Tyhjä node : http://www.yso.fi/onto/kto/p672 skos:exactMatch
-Tripleä [http://www.yso.fi/onto/kto/p672, http://www.w3.org/2004/02/skos/core#exactMatch, _:08c2426f4964c655f983b634a735ca22] ei otettu mukaan KOKOon
+Tripleä [http://www.yso.fi/onto/kto/p672, http://www.w3.org/2004/02/skos/core#exactMatch, _:17eeba24d727b86f6bfd0cf39ba36140] ei otettu mukaan KOKOon
 Luetaan ../Finto-data/vocabularies/liiko/mero-skos.ttl
 luetaan malli sisään.
-13:35:57.955 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/liiko/mero-skos.ttl
-13:35:57.955 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/liiko/mero-skos.ttl (LocatorFile)
+11:03:07.319 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/liiko/mero-skos.ttl
+11:03:07.319 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/liiko/mero-skos.ttl (LocatorFile)
 malli luettu sisään.
-Lisätään KOKOon 3650 http://www.yso.fi/onto/mero-meta/Concept -tyyppistä resurssia.
+Lisätään KOKOon 3792 http://www.yso.fi/onto/mero-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/maotao/maotao-skos.ttl
 luetaan malli sisään.
-13:35:59.384 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/maotao/maotao-skos.ttl
-13:35:59.384 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/maotao/maotao-skos.ttl (LocatorFile)
+11:03:10.947 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/maotao/maotao-skos.ttl
+11:03:10.948 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/maotao/maotao-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 2514 http://www.yso.fi/onto/tao-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/kulo/kulo-tynkäraato.ttl
 luetaan malli sisään.
-13:36:01.888 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kulo/kulo-tynkäraato.ttl
-13:36:01.888 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kulo/kulo-tynkäraato.ttl (LocatorFile)
+11:03:14.587 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/kulo/kulo-tynkäraato.ttl
+11:03:14.588 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/kulo/kulo-tynkäraato.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 0 http://www.yso.fi/onto/kulo-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/tero/tero-skos-koko.ttl
 luetaan malli sisään.
-13:36:01.906 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/tero/tero-skos-koko.ttl
-13:36:01.906 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/tero/tero-skos-koko.ttl (LocatorFile)
+11:03:14.621 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/tero/tero-skos-koko.ttl
+11:03:14.622 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/tero/tero-skos-koko.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 3393 http://www.yso.fi/onto/tero-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/afo/afo-skos.ttl
 luetaan malli sisään.
-13:36:04.028 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/afo/afo-skos.ttl
-13:36:04.028 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/afo/afo-skos.ttl (LocatorFile)
+11:03:16.828 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/afo/afo-skos.ttl
+11:03:16.831 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/afo/afo-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 5988 http://www.yso.fi/onto/afo-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/oma/oma-skos.ttl
 luetaan malli sisään.
-13:36:04.958 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/oma/oma-skos.ttl
-13:36:04.958 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/oma/oma-skos.ttl (LocatorFile)
+11:03:23.003 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/oma/oma-skos.ttl
+11:03:23.012 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/oma/oma-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 1592 http://www.yso.fi/onto/oma-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/juho/juho-skos.ttl
 luetaan malli sisään.
-13:36:07.816 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/juho/juho-skos.ttl
-13:36:07.816 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/juho/juho-skos.ttl (LocatorFile)
+11:04:00.114 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/juho/juho-skos.ttl
+11:04:00.115 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/juho/juho-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 1670 http://www.yso.fi/onto/juho-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/valo/valo-skos.ttl
 luetaan malli sisään.
-13:36:11.140 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/valo/valo-skos.ttl
-13:36:11.141 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/valo/valo-skos.ttl (LocatorFile)
+11:04:05.097 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/valo/valo-skos.ttl
+11:04:05.098 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/valo/valo-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 1933 http://www.yso.fi/onto/valo-meta/Concept -tyyppistä resurssia.
 Luetaan ../Finto-data/vocabularies/jupo/jupo-skos.ttl
 luetaan malli sisään.
-13:36:13.058 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/jupo/jupo-skos.ttl
-13:36:13.058 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/jupo/jupo-skos.ttl (LocatorFile)
+11:04:07.424 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/jupo/jupo-skos.ttl
+11:04:07.425 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/jupo/jupo-skos.ttl (LocatorFile)
 malli luettu sisään.
 Lisätään KOKOon 5837 http://www.yso.fi/onto/jupo-meta/Concept -tyyppistä resurssia.
 Käsitteellä http://www.yso.fi/onto/afo/p7809 ei ollut jarkeviä labeleita eikä sitä lisätty KOKOon.
@@ -116,10 +116,10 @@ Ongelma romautuksien labeleissa:  -- http://www.yso.fi/onto/valo/p219 -- http://
 Ongelma romautuksien labeleissa:  -- http://www.yso.fi/onto/kauno/p2178 -- http://www.yso.fi/onto/yso/p10936 pyykinpesu
 Ongelma romautuksien labeleissa:  -- http://www.yso.fi/onto/valo/p537 -- http://www.yso.fi/onto/yso/p27515 viestintäteoriat
 Ongelma romautuksien labeleissa:  -- http://www.yso.fi/onto/valo/p537 -- http://www.yso.fi/onto/valo/p536 väriteoriat
-Kokossa käsitteitä: 75716
-Linkitettyjä käsitteitä oli 86191
-Siivouksen jälkeen linkitettyjä on 10556
-Poistetaan 224kpl exactMatch -linkitettyjä deprekoituja käsitteitä
+Kokossa käsitteitä: 75914
+Linkitettyjä käsitteitä oli 86438
+Siivouksen jälkeen linkitettyjä on 10573
+Poistetaan 223kpl exactMatch -linkitettyjä deprekoituja käsitteitä
 Tripleä [http://www.yso.fi/onto/liito/p11509, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/jupo/p6327] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/liito/p3262, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/jupo/p5986] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/liito/p5232, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/jupo/p5524] ei otettu mukaan KOKOon
@@ -4760,6 +4760,7 @@ Tripleä [http://www.yso.fi/onto/liito/p13580, http://purl.org/dc/terms/isReplac
 Tripleä [http://www.yso.fi/onto/juho/p2963, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/yso/p5616] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/juho/p12078, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/yso/p17109] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/juho/p2923, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/yso/p642] ei otettu mukaan KOKOon
+Tripleä [http://www.yso.fi/onto/mero/m9843, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/mero/m10978] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/liito/p12853, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/jupo/p5779] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/liito/p11029, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/jupo/p4192] ei otettu mukaan KOKOon
 Tripleä [http://www.yso.fi/onto/juho/p5702, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/yso/p18970] ei otettu mukaan KOKOon
@@ -13361,6 +13362,8 @@ Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vas
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
+Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
+Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/mero/m11895 ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
@@ -13459,6 +13462,7 @@ Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vas
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
+Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso/p4556 ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
@@ -13482,6 +13486,7 @@ Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vas
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/kauno/p3665 ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
+Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
@@ -14170,6 +14175,8 @@ Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vas
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
+Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
+Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/mao/p11070 ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
@@ -14466,21 +14473,20 @@ Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vas
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
 Käsitteelle http://www.yso.fi/onto/yso-meta/deprecatedConcepts ei löytynyt vastaavaa koko-uria. Poistetaan viittaus uriin.
-Kokossa käsitteitä urittamisen jälkeen: 62457
+Kokossa käsitteitä urittamisen jälkeen: 62645
 Korjataan KOKOn labelit.
-KOKOsta poistettiin 13758 kpl ylimääräisiä labeleita.
+KOKOsta poistettiin 13781 kpl ylimääräisiä labeleita.
 Lisätään linkit aiemmassa KOKOssa olleisiin käsitteisiin.
 luetaan malli sisään.
-13:36:22.338 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-skos.ttl
-13:36:22.339 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-skos.ttl (LocatorFile)
+11:04:22.766 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-skos.ttl
+11:04:22.767 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-skos.ttl (LocatorFile)
 malli luettu sisään.
-13:36:26.765 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-replacedby.ttl
-13:36:26.765 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-replacedby.ttl (LocatorFile)
+11:04:29.007 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-replacedby.ttl
+11:04:29.009 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-replacedby.ttl (LocatorFile)
 1. ongelma: Edellisessä KOKOssa oli käsite, jolle ei loytynyt vastinetta uuteen KOKOon: hierarkian ulkopuoliset -- http://www.yso.fi/onto/koko/p88222
-1. vanhassa KOKOssa oli replaced-by-triple, jota ei voitu toisintaa uuteen KOKOon: [http://www.yso.fi/onto/koko/p45863, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/afo/p5538]
-2. vanhassa KOKOssa oli replaced-by-triple, jota ei voitu toisintaa uuteen KOKOon: [http://www.yso.fi/onto/koko/p63650, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/tero/D011550]
-3. vanhassa KOKOssa oli replaced-by-triple, jota ei voitu toisintaa uuteen KOKOon: [http://www.yso.fi/onto/koko/p71740, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/afo/p5538]
-Lisättiin 18656 replacedByta aiemmasta KOKOsta.
+2. ongelma: Edellisessä KOKOssa oli käsite, jolle ei loytynyt vastinetta uuteen KOKOon: lentokoneiden varalaskupaikat -- http://www.yso.fi/onto/koko/p82298
+1. vanhassa KOKOssa oli replaced-by-triple, jota ei voitu toisintaa uuteen KOKOon: [http://www.yso.fi/onto/koko/p63803, http://purl.org/dc/terms/isReplacedBy, http://www.yso.fi/onto/tero/D008727]
+Lisättiin 18666 replacedByta aiemmasta KOKOsta.
 Tarkistetaan ettei korvattuihin mene suhteita ja puretaan mahdolliset korvaavuusketjut.
 poistettiin:
 lisättiin:
@@ -14490,298 +14496,310 @@ lisättiin:
 Tarkistettu.
 Tulostetaan prefLabel-muutokset edelliseen KOKOon verrattuna.
 luetaan malli sisään.
-13:36:27.880 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-skos.ttl
-13:36:27.881 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-skos.ttl (LocatorFile)
+11:04:30.713 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-skos.ttl
+11:04:30.713 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-skos.ttl (LocatorFile)
 malli luettu sisään.
 KOKOn prefLabel muutokset edelliseen versioon verrattuna kielellä fi:
-1. http://www.yso.fi/onto/koko/p25358 -- HIV-tartunta => HIV-infektio
-2. http://www.yso.fi/onto/koko/p97032 -- rakennuksen siirto => rakennusten siirto
-3. http://www.yso.fi/onto/koko/p32551 -- nauhurit => ääninauhurit (äänentallennuslaitteet, äänentoistolaitteet)
-4. http://www.yso.fi/onto/koko/p9251 -- seulontatutkimus => seulontatutkimukset
-5. http://www.yso.fi/onto/koko/p48344 -- yritysfuusiot (yhteiskunnalliset tapahtumat, yritysjärjestelyt) => fuusiot (organisaatiot)
-6. http://www.yso.fi/onto/koko/p50300 -- kunniaväkivalta => kunniaan liittyvä väkivalta
-7. http://www.yso.fi/onto/koko/p11341 -- assosiaatio => mielleyhtymät
-8. http://www.yso.fi/onto/koko/p55999 -- leukoenkefalopatia => leukoenkefalopatiat
-9. http://www.yso.fi/onto/koko/p9413 -- noidanlukot => niittynoidanlukot
-10. http://www.yso.fi/onto/koko/p11169 -- kuntokartoitus => kuntoarviointi
-11. http://www.yso.fi/onto/koko/p31718 -- maatalous => maanviljely
-12. http://www.yso.fi/onto/koko/p89441 -- opiaattikorvaushoito => opioidikorvaushoito
-13. http://www.yso.fi/onto/koko/p3009 -- orgaaniset objektit => biologiset objektit
-14. http://www.yso.fi/onto/koko/p33604 -- kansatiede => etnologia
-15. http://www.yso.fi/onto/koko/p71261 -- eläinhoitolat => lemmikkihoitolat
-16. http://www.yso.fi/onto/koko/p7815 -- laboratoriotutkimus => laboratoriotutkimukset
-17. http://www.yso.fi/onto/koko/p93444 -- paavin kiertokirjeet => paavin kehotus- ja kiertokirjeet
-18. http://www.yso.fi/onto/koko/p31823 -- kehitys => kehittäminen
-19. http://www.yso.fi/onto/koko/p34277 -- fyysiset objektit => fyysiset objektit ja aineet
-20. http://www.yso.fi/onto/koko/p56151 -- Euro Disneyland => Disneyland Paris
-21. http://www.yso.fi/onto/koko/p48622 -- saintpauliat => soilikit
-22. http://www.yso.fi/onto/koko/p9551 -- stipendiaatit => apurahansaajat
-23. http://www.yso.fi/onto/koko/p17421 -- turvamiehet => turvatyöntekijät
-24. http://www.yso.fi/onto/koko/p69857 -- yhteisopettajuus => tiimiopetus
-25. http://www.yso.fi/onto/koko/p50325 -- runoromaanit => runo- ja säeromaanit
-26. http://www.yso.fi/onto/koko/p33708 -- liikuntavammaiset => liikkumisesteiset
-27. http://www.yso.fi/onto/koko/p32723 -- moderni => moderniteetti
-28. http://www.yso.fi/onto/koko/p16243 -- amyotrofinen lateraaliskleroosi => ALS-tauti
-29. http://www.yso.fi/onto/koko/p78427 -- radat => liikeradat
-30. http://www.yso.fi/onto/koko/p12999 -- kirvesmiehet => timpurit (ammatit, ammattiin tai työtehtävään liittyvä rooli)
-31. http://www.yso.fi/onto/koko/p18411 -- kunniamurha => kunniaan liittyvä murha
-32. http://www.yso.fi/onto/koko/p5353 -- kirjasinlajit => kirjasinlajit ja -tyylit
-33. http://www.yso.fi/onto/koko/p37351 -- kansatieteilijät => etnologit
-34. http://www.yso.fi/onto/koko/p44875 -- paavalinkukka => orvokkipaavalinkukka
-35. http://www.yso.fi/onto/koko/p52027 -- matkalaukkulapset => kolmannen kulttuurin lapset
-36. http://www.yso.fi/onto/koko/p10775 -- palkkasoturit => palkkasotilaat
-37. http://www.yso.fi/onto/koko/p3554 -- sähköinen asiointi => digitaalinen asiointi
-38. http://www.yso.fi/onto/koko/p55433 -- pungat => alvet
-39. http://www.yso.fi/onto/koko/p35415 -- atk-laitteet => tietokonelaitteet
-40. http://www.yso.fi/onto/koko/p54082 -- sähköiset palvelut => digitaaliset palvelut
-41. http://www.yso.fi/onto/koko/p97113 -- punikkitatit => lehmäntatit ja punikkitatit
-42. http://www.yso.fi/onto/koko/p60485 -- pikavalmistus => materiaalia lisäävä valmistus
-43. http://www.yso.fi/onto/koko/p16107 -- rahvaanrunoilijat => kansanrunoilijat
+1. http://www.yso.fi/onto/koko/p65729 -- liikennejärjestelyt (toiminta) => liikennejärjestely
+2. http://www.yso.fi/onto/koko/p32855 -- rakennusaineet => rakennusmateriaalit
+3. http://www.yso.fi/onto/koko/p32353 -- julkaisutoiminta => sähköinen julkaisutoiminta
+4. http://www.yso.fi/onto/koko/p5375 -- sosiaaliasiamiehet => sosiaaliasiavastaavat
+5. http://www.yso.fi/onto/koko/p26146 -- WISC => älykkyystestit
+6. http://www.yso.fi/onto/koko/p10914 -- vanhusten asema => ikääntyneiden asema
+7. http://www.yso.fi/onto/koko/p6028 -- kirjaaminen => dokumentointi ja kirjaaminen
+8. http://www.yso.fi/onto/koko/p31291 -- huvilat => kesähuvilat (asuinrakennukset, vapaa-ajan asunnot)
+9. http://www.yso.fi/onto/koko/p82276 -- palvelualueet => maantien palvelualueet
+10. http://www.yso.fi/onto/koko/p14049 -- rikasteet => malmirikasteet
+11. http://www.yso.fi/onto/koko/p16818 -- freestyle => freestylehiihto
+12. http://www.yso.fi/onto/koko/p2569 -- lääkintäesimiehet => ensihoitomestarit
+13. http://www.yso.fi/onto/koko/p1 -- atk-suunnittelijat => tietotekniikkasuunnittelijat
+14. http://www.yso.fi/onto/koko/p9532 -- vanhustenhuoltolaitokset => ikääntyneiden hoitolaitokset
+15. http://www.yso.fi/onto/koko/p92053 -- tärinä (haitat) => tärinähaitat
+16. http://www.yso.fi/onto/koko/p69994 -- alkoholilaki => alkoholilainsäädäntö
+17. http://www.yso.fi/onto/koko/p1368 -- mietiskely => meditaatio
+18. http://www.yso.fi/onto/koko/p6651 -- mikrotukihenkilöt => tietotekniikkatukihenkilöt
+19. http://www.yso.fi/onto/koko/p73709 -- aistiyliherkkyys => aistiherkkyys
+20. http://www.yso.fi/onto/koko/p56280 -- atk-tuki => tietotekniikkatuki
+21. http://www.yso.fi/onto/koko/p13418 -- sukellus- ja ylipainelääketiede => sukelluslääketiede
+22. http://www.yso.fi/onto/koko/p609 -- potilasasiamiehet => potilasasiavastaavat
+23. http://www.yso.fi/onto/koko/p17007 -- kehitysvammahuolto => erityishuolto
+24. http://www.yso.fi/onto/koko/p94808 -- Israelin ja Hamasin sota (2023-) => Gazan sota (2023-)
+25. http://www.yso.fi/onto/koko/p81642 -- polkupyöräliikenne => pyöräliikenne
+26. http://www.yso.fi/onto/koko/p7423 -- harakankeltanot => voikeltanot
+27. http://www.yso.fi/onto/koko/p36061 -- ompelukaavat => kaavoitus (käsityöt)
+28. http://www.yso.fi/onto/koko/p57203 -- meri-VHF-laitteet => VHF-puhelimet
+29. http://www.yso.fi/onto/koko/p69772 -- novellisarjakuvat => sarjakuvanovellit
 KOKOn prefLabel muutokset edelliseen versioon verrattuna kielellä sv:
-1. http://www.yso.fi/onto/koko/p89043 -- smurffar => smurfar
-2. http://www.yso.fi/onto/koko/p53512 -- funktionsstörningar => dysfunktioner (fysiologi)
-3. http://www.yso.fi/onto/koko/p32723 -- det moderna => modernitet
-4. http://www.yso.fi/onto/koko/p60485 -- snabbtillverkning => additiv tillverkning
-5. http://www.yso.fi/onto/koko/p33168 -- resultatstyrning => resultatorienterad ledning
-6. http://www.yso.fi/onto/koko/p33535 -- datakonst => datorkonst
-7. http://www.yso.fi/onto/koko/p3682 -- datasekretess => dataskydd
-8. http://www.yso.fi/onto/koko/p1865 -- beställare-producent-modeller => beställar–utförar-modeller
-9. http://www.yso.fi/onto/koko/p71261 -- djurhotell => djurpensionat och -daghem
-10. http://www.yso.fi/onto/koko/p2042 -- huvudfotingar => bläckfiskar
-11. http://www.yso.fi/onto/koko/p18411 -- hedersmord => hedersrelaterat mord
-12. http://www.yso.fi/onto/koko/p30596 -- rekonstruktion (återskapande av naturtillstånd) => naturrestaurering
-13. http://www.yso.fi/onto/koko/p55433 -- miren => lysingar
-14. http://www.yso.fi/onto/koko/p14974 -- ormbunksväxter => ormbunkar
-15. http://www.yso.fi/onto/koko/p54082 -- elektroniska tjänster => digitala tjänster
-16. http://www.yso.fi/onto/koko/p30901 -- fotografiska filmer => filmer (fotografering och filmning)
-17. http://www.yso.fi/onto/koko/p48344 -- företagsfusioner => fusioner (organisationer)
-18. http://www.yso.fi/onto/koko/p11364 -- bläckfiskar => tvågälade bläckfiskar
-19. http://www.yso.fi/onto/koko/p89441 -- opiatsubstitutionsbehandling => opioidsubstitutionsbehandling
-20. http://www.yso.fi/onto/koko/p71234 -- inspelningar (objekt) => upptagningar
-21. http://www.yso.fi/onto/koko/p58887 -- tandkarpar => levandefödande tandkarpar
-22. http://www.yso.fi/onto/koko/p3009 -- organiska objekt => biologiska objekt
-23. http://www.yso.fi/onto/koko/p34747 -- helsädesensilage => foderkonservering
-24. http://www.yso.fi/onto/koko/p5353 -- snittvarianter => typsnitt och snittvarianter
-25. http://www.yso.fi/onto/koko/p33708 -- rörelsehämmade => personer med rörelsehinder
-26. http://www.yso.fi/onto/koko/p93444 -- påvliga encyklikor => påvens apostoliska uppmaningar och encyklikor
-27. http://www.yso.fi/onto/koko/p7539 -- fritidsmotion => motionshobby
-28. http://www.yso.fi/onto/koko/p56151 -- Euro Disneyland => Disneyland Paris
-29. http://www.yso.fi/onto/koko/p52193 -- taggfeniga fiskar => tandkarpar
-30. http://www.yso.fi/onto/koko/p17421 -- säkerhetsmän => säkerhetsarbetare
-31. http://www.yso.fi/onto/koko/p47881 -- allmän frostfjäril => mindre frostfjäril
-32. http://www.yso.fi/onto/koko/p2880 -- resultatorienterad ledning => resultatstyrning
-33. http://www.yso.fi/onto/koko/p32630 -- hemarbete => hushållsarbete
-34. http://www.yso.fi/onto/koko/p69857 -- kompanjonlärarskap => teamundervisning
-35. http://www.yso.fi/onto/koko/p31450 -- välfärd => välmående
-36. http://www.yso.fi/onto/koko/p45339 -- primulor => vivor
-37. http://www.yso.fi/onto/koko/p31406 -- husmödrar och värdinnor => husmödrar
-38. http://www.yso.fi/onto/koko/p53555 -- beräkningsmetoder => kalkylmetoder
-39. http://www.yso.fi/onto/koko/p32713 -- mobiltjänster => mobilkommunikationstjänster (teletjänster)
-40. http://www.yso.fi/onto/koko/p48622 -- saintpauliasläktet => kornettblommor
-41. http://www.yso.fi/onto/koko/p31507 -- staket => stängsel
-42. http://www.yso.fi/onto/koko/p55999 -- leukoencefalopati => leukoencefalopatier
-43. http://www.yso.fi/onto/koko/p30802 -- tätningar => komprimering (förstärkning)
-44. http://www.yso.fi/onto/koko/p5091 -- vindsurfing => brädsegling
-45. http://www.yso.fi/onto/koko/p11169 -- konditionskartläggning => konditionsbedömning
-46. http://www.yso.fi/onto/koko/p32551 -- bandspelare => ljudbandspelare
-47. http://www.yso.fi/onto/koko/p34277 -- fysiska objekt => fysiska objekt och ämnen
-48. http://www.yso.fi/onto/koko/p97032 -- flyttning av byggnad => flyttning av byggnader
-49. http://www.yso.fi/onto/koko/p18729 -- gerillasoldater => partigängare (finländska soldater)
-50. http://www.yso.fi/onto/koko/p34066 -- ångbåtar => ångfartyg
-51. http://www.yso.fi/onto/koko/p72850 -- friformsframställning => 3D-printning
-52. http://www.yso.fi/onto/koko/p35820 -- identifierare => detektorer
-53. http://www.yso.fi/onto/koko/p7815 -- laboratorieundersökning => laboratorieundersökningar
-54. http://www.yso.fi/onto/koko/p34459 -- granatgevär => rekylfria pansarvärnsvapen
-55. http://www.yso.fi/onto/koko/p30633 -- handskrifter och manuskript => handskrifter
-56. http://www.yso.fi/onto/koko/p2420 -- utbrändhet => utmattning
-57. http://www.yso.fi/onto/koko/p3554 -- elektronisk ärendehantering => digital ärendehantering
-58. http://www.yso.fi/onto/koko/p60380 -- historisk thriller => historiska thrillers (litteratur)
-59. http://www.yso.fi/onto/koko/p32390 -- huvudsyssla hemma => förvärvsarbete hemma
-Uudessa KOKOssa on 181 uutta käsitettä.
-1. http://www.yso.fi/onto/koko/p97369 = kimbangulaisuus
-2. http://www.yso.fi/onto/koko/p97367 = bassoklarinetti
-3. http://www.yso.fi/onto/koko/p97368 = luutistit
-4. http://www.yso.fi/onto/koko/p97372 = lääkejätteet
-5. http://www.yso.fi/onto/koko/p97373 = ituradan mutaatiot
-6. http://www.yso.fi/onto/koko/p97370 = aaltopahvi
-7. http://www.yso.fi/onto/koko/p97371 = taiko
-8. http://www.yso.fi/onto/koko/p97376 = työuupumus
-9. http://www.yso.fi/onto/koko/p97377 = käyttöehdot
-10. http://www.yso.fi/onto/koko/p97374 = glitch-musiikki
-11. http://www.yso.fi/onto/koko/p97375 = sopimussotilaat
-12. http://www.yso.fi/onto/koko/p97378 = sesessionistit (taide)
-13. http://www.yso.fi/onto/koko/p97379 = tehostettu toipuminen leikkauksesta
-14. http://www.yso.fi/onto/koko/p97383 = tekonivelleikkaukset
-15. http://www.yso.fi/onto/koko/p97384 = stokastiset differentiaaliyhtälöt
-16. http://www.yso.fi/onto/koko/p97381 = laajavastuinen hoitotyö
-17. http://www.yso.fi/onto/koko/p97382 = opiskelu-uupumus
-18. http://www.yso.fi/onto/koko/p97387 = tryptaasit
-19. http://www.yso.fi/onto/koko/p97388 = rikkikiisu
-20. http://www.yso.fi/onto/koko/p97385 = lineaariset funktiot
-21. http://www.yso.fi/onto/koko/p97386 = anafylaksia (sairauskohtaukset)
-22. http://www.yso.fi/onto/koko/p97380 = ritsat
-23. http://www.yso.fi/onto/koko/p97389 = Launeen kirkko
-24. http://www.yso.fi/onto/koko/p97394 = biotulostus
-25. http://www.yso.fi/onto/koko/p97395 = verotusneuvokset
-26. http://www.yso.fi/onto/koko/p97392 = yhdistelmärahastot
-27. http://www.yso.fi/onto/koko/p97393 = osakerahastot
-28. http://www.yso.fi/onto/koko/p97398 = saperonit
-29. http://www.yso.fi/onto/koko/p97399 = CBRNE-uhat
-30. http://www.yso.fi/onto/koko/p97396 = virtuaalinen yksityisverkko
-31. http://www.yso.fi/onto/koko/p97397 = energianhallintajärjestelmät
-32. http://www.yso.fi/onto/koko/p97390 = miso
-33. http://www.yso.fi/onto/koko/p97391 = ex vivo -menetelmä
-34. http://www.yso.fi/onto/koko/p97336 = Keski-Pohjanmaan pelastuslaitos
-35. http://www.yso.fi/onto/koko/p97337 = Kainuun pelastuslaitos
-36. http://www.yso.fi/onto/koko/p97334 = Etelä-Pohjanmaan pelastuslaitos
-37. http://www.yso.fi/onto/koko/p97335 = Itä-Uudenmaan pelastuslaitos
-38. http://www.yso.fi/onto/koko/p97338 = Pohjois-Karjalan rajavartiosto
-39. http://www.yso.fi/onto/koko/p97339 = Päijät-Hämeen pelastuslaitos
-40. http://www.yso.fi/onto/koko/p97340 = Helsingin kaupungin pelastuslaitos
-41. http://www.yso.fi/onto/koko/p97343 = Raja- ja merivartiokoulu
-42. http://www.yso.fi/onto/koko/p97344 = Länsi-Uudenmaan pelastuslaitos
-43. http://www.yso.fi/onto/koko/p97341 = Lapin pelastuslaitos
-44. http://www.yso.fi/onto/koko/p97342 = Keski-Suomen pelastuslaitos
-45. http://www.yso.fi/onto/koko/p97347 = Etelä-Karjalan pelastuslaitos
-46. http://www.yso.fi/onto/koko/p97348 = Pohjanmaan pelastuslaitos
-47. http://www.yso.fi/onto/koko/p97345 = totuus- ja sovintoprosessi
-48. http://www.yso.fi/onto/koko/p97346 = Etelä-Savon pelastuslaitos
-49. http://www.yso.fi/onto/koko/p97349 = Länsi-Suomen merivartiosto
-50. http://www.yso.fi/onto/koko/p97350 = Rajavartiolaitoksen esikunta
-51. http://www.yso.fi/onto/koko/p97351 = Pohjois-Savon pelastuslaitos
-52. http://www.yso.fi/onto/koko/p97354 = Varsinais-Suomen pelastuslaitos
-53. http://www.yso.fi/onto/koko/p97355 = Vartiolentolaivue
-54. http://www.yso.fi/onto/koko/p97352 = Suomenlahden merivartiosto
-55. http://www.yso.fi/onto/koko/p97353 = Satakunnan pelastuslaitos
-56. http://www.yso.fi/onto/koko/p97358 = Kaakkois-Suomen rajavartiosto
-57. http://www.yso.fi/onto/koko/p97359 = Pohjois-Pohjanmaan pelastuslaitos
-58. http://www.yso.fi/onto/koko/p97356 = Pohjois-Karjalan pelastuslaitos
-59. http://www.yso.fi/onto/koko/p97357 = Pirkanmaan pelastuslaitos
-60. http://www.yso.fi/onto/koko/p97361 = Kanta-Hämeen pelastuslaitos
-61. http://www.yso.fi/onto/koko/p97362 = Kainuun rajavartiosto
-62. http://www.yso.fi/onto/koko/p97360 = Keski-Uudenmaan pelastuslaitos
-63. http://www.yso.fi/onto/koko/p97366 = klarinettimusiikki
-64. http://www.yso.fi/onto/koko/p97363 = Kymenlaakson pelastuslaitos
-65. http://www.yso.fi/onto/koko/p97364 = Lapin rajavartiosto
-66. http://www.yso.fi/onto/koko/p97408 = post-punk
-67. http://www.yso.fi/onto/koko/p97409 = energiakatselmus
-68. http://www.yso.fi/onto/koko/p97402 = kliininen eläinlääketiede
-69. http://www.yso.fi/onto/koko/p97403 = miinoittaminen (suluttaminen)
-70. http://www.yso.fi/onto/koko/p97400 = tuolijooga
-71. http://www.yso.fi/onto/koko/p97401 = parasosiaaliset suhteet
-72. http://www.yso.fi/onto/koko/p97406 = retkeilykartat
-73. http://www.yso.fi/onto/koko/p97407 = yhteisoperaatiot (sotilasoperaatiot)
-74. http://www.yso.fi/onto/koko/p97404 = selitettävissä oleva tekoäly
-75. http://www.yso.fi/onto/koko/p97405 = aurinkokeratoosi
-76. http://www.yso.fi/onto/koko/p97410 = monitoimintaympäristöoperaatiot
-77. http://www.yso.fi/onto/koko/p97419 = tietojen palautus
-78. http://www.yso.fi/onto/koko/p97413 = aromataasinestäjät
-79. http://www.yso.fi/onto/koko/p97414 = kämppäemännät
-80. http://www.yso.fi/onto/koko/p97411 = kynttilämansetit (elottomat objektit)
-81. http://www.yso.fi/onto/koko/p97412 = yhtymät (sotilaalliset organisaatiot)
-82. http://www.yso.fi/onto/koko/p97417 = energiamurros
-83. http://www.yso.fi/onto/koko/p97418 = valikoiva syöminen
-84. http://www.yso.fi/onto/koko/p97415 = ketoasidoosi
-85. http://www.yso.fi/onto/koko/p97416 = ekstraktivismi (yhteiskunnalliset järjestelmät)
-86. http://www.yso.fi/onto/koko/p97420 = oppimisen tuki
-87. http://www.yso.fi/onto/koko/p97421 = kognitiivinen toimintakyky
-88. http://www.yso.fi/onto/koko/p97424 = matalan kynnyksen palvelut
-89. http://www.yso.fi/onto/koko/p97425 = antenniryhmät
-90. http://www.yso.fi/onto/koko/p97422 = ylikulutus
-91. http://www.yso.fi/onto/koko/p97423 = digiherbaariot
-92. http://www.yso.fi/onto/koko/p97428 = moniomiikka
-93. http://www.yso.fi/onto/koko/p97429 = humanistinen psykoterapia
-94. http://www.yso.fi/onto/koko/p97426 = luonnonvaraisten eläinten tai kasvien kauppa
-95. http://www.yso.fi/onto/koko/p97427 = taistelutahto (sodankäynti)
-96. http://www.yso.fi/onto/koko/p97431 = vaikutusten arviointi
-97. http://www.yso.fi/onto/koko/p97432 = eksistentiaalinen psykoterapia
-98. http://www.yso.fi/onto/koko/p97430 = seston
-99. http://www.yso.fi/onto/koko/p97435 = keuhkoveritulppa
-100. http://www.yso.fi/onto/koko/p97436 = hmong-mien-kielet
-101. http://www.yso.fi/onto/koko/p97433 = viivytys (sotatoimet)
-102. http://www.yso.fi/onto/koko/p97434 = kierrätysravinteet
-103. http://www.yso.fi/onto/koko/p97439 = laskennalliset menetelmät
-104. http://www.yso.fi/onto/koko/p97437 = luontopohjaiset ratkaisut
-105. http://www.yso.fi/onto/koko/p97438 = eläinten turvakodit
-106. http://www.yso.fi/onto/koko/p97442 = infantiilispasmit
-107. http://www.yso.fi/onto/koko/p97443 = progeria
-108. http://www.yso.fi/onto/koko/p97440 = energiaravintoaineet
-109. http://www.yso.fi/onto/koko/p97441 = löytöeläinkodit
-110. http://www.yso.fi/onto/koko/p97488 = satelliittihavainnot
-111. http://www.yso.fi/onto/koko/p97489 = itsesäätöinen oppiminen
-112. http://www.yso.fi/onto/koko/p97493 = salaaminen
-113. http://www.yso.fi/onto/koko/p97494 = pilvifysiikka
-114. http://www.yso.fi/onto/koko/p97491 = tullilainsäädäntö
-115. http://www.yso.fi/onto/koko/p97492 = lyhytvuokraus
-116. http://www.yso.fi/onto/koko/p97497 = Ensimmäinen Kongon sota
-117. http://www.yso.fi/onto/koko/p97498 = uusmaterialismi
-118. http://www.yso.fi/onto/koko/p97495 = illiberaali demokratia
-119. http://www.yso.fi/onto/koko/p97496 = kustannus-vaikuttavuusanalyysi
-120. http://www.yso.fi/onto/koko/p97490 = hämähäkinseitti
-121. http://www.yso.fi/onto/koko/p97499 = tulvametsät
-122. http://www.yso.fi/onto/koko/p97446 = yleisuusiguinealaiset kielet
-123. http://www.yso.fi/onto/koko/p97447 = vihanneskaali
-124. http://www.yso.fi/onto/koko/p97444 = emättimentähystys
-125. http://www.yso.fi/onto/koko/p97445 = tonsillektomia
-126. http://www.yso.fi/onto/koko/p97448 = viromi
-127. http://www.yso.fi/onto/koko/p97449 = arabinoosi
-128. http://www.yso.fi/onto/koko/p97450 = kasviuutteet
-129. http://www.yso.fi/onto/koko/p97453 = integroitu optiikka
-130. http://www.yso.fi/onto/koko/p97454 = dajakit
-131. http://www.yso.fi/onto/koko/p97451 = nogait
-132. http://www.yso.fi/onto/koko/p97452 = prekursorit (kemia)
-133. http://www.yso.fi/onto/koko/p97457 = nanolangat
-134. http://www.yso.fi/onto/koko/p97458 = satunnaiskentät
-135. http://www.yso.fi/onto/koko/p97455 = joustava elektroniikka
-136. http://www.yso.fi/onto/koko/p97456 = spintroniikka
-137. http://www.yso.fi/onto/koko/p97459 = pyörrekovarianssi
-138. http://www.yso.fi/onto/koko/p97460 = ääriarvoteoria
-139. http://www.yso.fi/onto/koko/p97461 = kammiomittaus
-140. http://www.yso.fi/onto/koko/p97464 = hampaiden menetys
-141. http://www.yso.fi/onto/koko/p97465 = Pyhän Katariinan luostari (Tver)
-142. http://www.yso.fi/onto/koko/p97462 = meriturvallisuus (liikenneturvallisuus)
-143. http://www.yso.fi/onto/koko/p97463 = ryöstely
-144. http://www.yso.fi/onto/koko/p97468 = marulapuu
-145. http://www.yso.fi/onto/koko/p97469 = otaraspikat
-146. http://www.yso.fi/onto/koko/p97466 = viruslääkkeet (mikrobilääkkeet)
-147. http://www.yso.fi/onto/koko/p97467 = tasapainoelimistö
-148. http://www.yso.fi/onto/koko/p97471 = apinanleipäpuu
-149. http://www.yso.fi/onto/koko/p97472 = vasemman kammion hypertrofia
-150. http://www.yso.fi/onto/koko/p97470 = pienten aivoverisuonten taudit
-151. http://www.yso.fi/onto/koko/p97475 = tendinopatia
-152. http://www.yso.fi/onto/koko/p97476 = vastalääkkeet
-153. http://www.yso.fi/onto/koko/p97473 = ankyloosi
-154. http://www.yso.fi/onto/koko/p97474 = närästys (ruoansulatuselinten taudit)
-155. http://www.yso.fi/onto/koko/p97479 = keltarauhanen
-156. http://www.yso.fi/onto/koko/p97477 = aktinoidit
-157. http://www.yso.fi/onto/koko/p97478 = ohutneulabiopsia
-158. http://www.yso.fi/onto/koko/p97482 = transkriptomiikka (bioinformatiikka)
-159. http://www.yso.fi/onto/koko/p97483 = hampaanpoisto
-160. http://www.yso.fi/onto/koko/p97480 = rituksimabi
-161. http://www.yso.fi/onto/koko/p97481 = metotreksaatti
-162. http://www.yso.fi/onto/koko/p97486 = isopreeni
-163. http://www.yso.fi/onto/koko/p97487 = ihmisen ja robotin vuorovaikutus
-164. http://www.yso.fi/onto/koko/p97484 = Optinan luostari
-165. http://www.yso.fi/onto/koko/p97485 = glykokalyksi
-166. http://www.yso.fi/onto/koko/p97509 = keinotekoinen fotosynteesi
-167. http://www.yso.fi/onto/koko/p97507 = sukusolujen luovutus
-168. http://www.yso.fi/onto/koko/p97508 = urakan luovutus
-169. http://www.yso.fi/onto/koko/p97501 = säteilypakote
-170. http://www.yso.fi/onto/koko/p97502 = luhdat
-171. http://www.yso.fi/onto/koko/p97500 = Toinen Kongon sota
-172. http://www.yso.fi/onto/koko/p97505 = kvanttioptiikka
-173. http://www.yso.fi/onto/koko/p97506 = virtausmekaniikka
-174. http://www.yso.fi/onto/koko/p97503 = tietolähdetoiminta (viranomaistoiminta)
-175. http://www.yso.fi/onto/koko/p97504 = power-to-X-teknologiat
-176. http://www.yso.fi/onto/koko/p97512 = rahansiirto
-177. http://www.yso.fi/onto/koko/p97513 = veronpalautus
-178. http://www.yso.fi/onto/koko/p97510 = nollavika
-179. http://www.yso.fi/onto/koko/p97511 = seurasiirrot
-180. http://www.yso.fi/onto/koko/p97514 = kaasun siirto
-181. http://www.yso.fi/onto/koko/p97515 = paluulogistiikka
+1. http://www.yso.fi/onto/koko/p54064 -- ytvegetation => markvegetation
+2. http://www.yso.fi/onto/koko/p10144 -- betongarbeten => betongarbete
+3. http://www.yso.fi/onto/koko/p31324 -- tillrinningsområden => avrinningsområden
+4. http://www.yso.fi/onto/koko/p9330 -- queer-forskning => queerforskning
+5. http://www.yso.fi/onto/koko/p33030 -- smiderier => smidesverkstäder
+6. http://www.yso.fi/onto/koko/p7508 -- vattenloppor => hinnkräftor
+7. http://www.yso.fi/onto/koko/p613 -- hela tal => heltal
+8. http://www.yso.fi/onto/koko/p2317 -- pogonophorer => skäggmaskar
+9. http://www.yso.fi/onto/koko/p2039 -- Bechterews sjukdom => ankyloserande spondylit
+10. http://www.yso.fi/onto/koko/p64611 -- viralmarknadsföring => viral marknadsföring
+11. http://www.yso.fi/onto/koko/p55654 -- sanitära olägenheter => negativa hälsoeffekter
+12. http://www.yso.fi/onto/koko/p8141 -- åttaarmad bläckfisk (art) => jättekrake
+13. http://www.yso.fi/onto/koko/p18224 -- lunch => luncher
+14. http://www.yso.fi/onto/koko/p14091 -- affärscentra => affärscentrum
+15. http://www.yso.fi/onto/koko/p46475 -- underväxter (odling) => insåningsgrödor
+16. http://www.yso.fi/onto/koko/p18860 -- makrillar => makrillfiskar
+17. http://www.yso.fi/onto/koko/p52173 -- psykiatriska sjukvårdare => psykiatriska sjukskötare
+18. http://www.yso.fi/onto/koko/p2473 -- dokumentationscentra => dokumentationscentraler
+19. http://www.yso.fi/onto/koko/p78427 -- banor => rörelsebanor
+20. http://www.yso.fi/onto/koko/p1731 -- nogai => nogaiska
+21. http://www.yso.fi/onto/koko/p56431 -- sepior => sepialiknande bläckfiskar
+22. http://www.yso.fi/onto/koko/p51858 -- hantaanvirus => hantavirus
+23. http://www.yso.fi/onto/koko/p53394 -- brunch => bruncher
+24. http://www.yso.fi/onto/koko/p15718 -- penninghantering => penninganvändning
+25. http://www.yso.fi/onto/koko/p51564 -- gräsartade växter => tågväxter
+26. http://www.yso.fi/onto/koko/p5105 -- hummer => europeisk hummer
+27. http://www.yso.fi/onto/koko/p71367 -- jordfästningar => begravningar (ceremonier)
+28. http://www.yso.fi/onto/koko/p62474 -- snabbskrinnare => hastighetsåkare (skridskoåkning)
+29. http://www.yso.fi/onto/koko/p1 -- adb-planerare => it-planerare
+30. http://www.yso.fi/onto/koko/p37721 -- slagborrar => slagborrmaskiner
+31. http://www.yso.fi/onto/koko/p18845 -- echiurider => skedmaskar
+32. http://www.yso.fi/onto/koko/p17972 -- frukost => frukostar
+33. http://www.yso.fi/onto/koko/p63822 -- kompanjonundervisning => samundervisning (flera lärare)
+34. http://www.yso.fi/onto/koko/p12741 -- priapuloider => snabelsäckmaskar
+35. http://www.yso.fi/onto/koko/p34764 -- liggsäd => liggväxt
+36. http://www.yso.fi/onto/koko/p12335 -- orgelharmonium => harmonium
+37. http://www.yso.fi/onto/koko/p30631 -- utglesning => kronutglesning
+38. http://www.yso.fi/onto/koko/p9251 -- screening => massundersökningar (medicin)
+39. http://www.yso.fi/onto/koko/p33919 -- riksarkiv => nationalarkiv
+40. http://www.yso.fi/onto/koko/p73160 -- vätskediffusions-MR => diffusionstensoravbildning
+41. http://www.yso.fi/onto/koko/p33186 -- finska fåret => finskt lantrasfår
+42. http://www.yso.fi/onto/koko/p11341 -- association => associationer (psykologi)
+43. http://www.yso.fi/onto/koko/p31860 -- byggnadslov => bygglov
+44. http://www.yso.fi/onto/koko/p55094 -- militäradministration => militärförvaltning
+45. http://www.yso.fi/onto/koko/p16818 -- freestyle (vintersport) => freestyleskidåkning
+46. http://www.yso.fi/onto/koko/p97508 -- avlämnande av entreprenad => överlämnande av entreprenad
+47. http://www.yso.fi/onto/koko/p36435 -- imitationsstilar => nystilar
+48. http://www.yso.fi/onto/koko/p9065 -- havsgråsuggor => gråsuggor och tånglöss
+49. http://www.yso.fi/onto/koko/p32353 -- publikationsverksamhet => elektronisk publicering
+50. http://www.yso.fi/onto/koko/p69994 -- alkohollag => alkohollagstiftning
+51. http://www.yso.fi/onto/koko/p14800 -- sales promotion => säljfrämjande åtgärder
+52. http://www.yso.fi/onto/koko/p11305 -- MCTD => blandad bindvävssjukdom
+53. http://www.yso.fi/onto/koko/p7423 -- gråfibblor => stångfibblor
+54. http://www.yso.fi/onto/koko/p81566 -- aktivitet med objekt => riktad aktivitet
+55. http://www.yso.fi/onto/koko/p1570 -- äppelvinäger => äppelcidervinäger
+56. http://www.yso.fi/onto/koko/p6631 -- hovsmeder => hovslagare
+57. http://www.yso.fi/onto/koko/p51632 -- stenbräckväxter => stenbräckeväxter
+58. http://www.yso.fi/onto/koko/p55938 -- Europarådets konvention om skydd för barn mot sexuellt utnyttjande och sexuella övergrepp => Europarådets konvention om skydd för barn mot sexuell exploatering och sexuella övergrepp
+59. http://www.yso.fi/onto/koko/p3272 -- inre motivation => på egna villkor
+60. http://www.yso.fi/onto/koko/p32751 -- målleväxter => mållväxter
+61. http://www.yso.fi/onto/koko/p31583 -- krysantemumsläktet => krysantemer
+Uudessa KOKOssa on 205 uutta käsitettä.
+1. http://www.yso.fi/onto/koko/p97567 = hartiadystokia
+2. http://www.yso.fi/onto/koko/p97568 = helppo ruoanlaitto
+3. http://www.yso.fi/onto/koko/p97565 = poikakalenterit
+4. http://www.yso.fi/onto/koko/p97566 = kansakunnan rakentaminen
+5. http://www.yso.fi/onto/koko/p97569 = smektiitti
+6. http://www.yso.fi/onto/koko/p97570 = tutkimusaineiston hallinta
+7. http://www.yso.fi/onto/koko/p97571 = feministinen kritiikki
+8. http://www.yso.fi/onto/koko/p97574 = kulttuurineuvokset
+9. http://www.yso.fi/onto/koko/p97575 = arkkiatrit
+10. http://www.yso.fi/onto/koko/p97572 = Windows 11
+11. http://www.yso.fi/onto/koko/p97573 = korallikäärmeet
+12. http://www.yso.fi/onto/koko/p97578 = kalju-uakari
+13. http://www.yso.fi/onto/koko/p97579 = tamanduat
+14. http://www.yso.fi/onto/koko/p97576 = kardemumma
+15. http://www.yso.fi/onto/koko/p97577 = valjukarvakat
+16. http://www.yso.fi/onto/koko/p97581 = arat
+17. http://www.yso.fi/onto/koko/p97582 = Tampereen vanha kirkko
+18. http://www.yso.fi/onto/koko/p97580 = peukaloinen
+19. http://www.yso.fi/onto/koko/p97585 = Paarskylän kartano
+20. http://www.yso.fi/onto/koko/p97586 = kohdun supistukset
+21. http://www.yso.fi/onto/koko/p97583 = pasaatituulten kohtaamisvyöhyke
+22. http://www.yso.fi/onto/koko/p97584 = suojaosa (etuudet)
+23. http://www.yso.fi/onto/koko/p97589 = magnetometrit
+24. http://www.yso.fi/onto/koko/p97587 = araneesi
+25. http://www.yso.fi/onto/koko/p97588 = yöpymisraha (sosiaalietuudet)
+26. http://www.yso.fi/onto/koko/p97592 = liejuryömijät
+27. http://www.yso.fi/onto/koko/p97593 = puheohjaus
+28. http://www.yso.fi/onto/koko/p97590 = johtimet (kielitiede)
+29. http://www.yso.fi/onto/koko/p97591 = glukosamiini
+30. http://www.yso.fi/onto/koko/p97596 = gastrulaatio
+31. http://www.yso.fi/onto/koko/p97597 = data-analyysi
+32. http://www.yso.fi/onto/koko/p97594 = fotodiodit
+33. http://www.yso.fi/onto/koko/p97595 = pikkuaivot
+34. http://www.yso.fi/onto/koko/p97598 = sähköpotkulaudat
+35. http://www.yso.fi/onto/koko/p97599 = Fischer–Tropsch synteesi
+36. http://www.yso.fi/onto/koko/p97644 = viheromaisuus
+37. http://www.yso.fi/onto/koko/p97645 = viherkannet
+38. http://www.yso.fi/onto/koko/p97642 = yksilöliikenne
+39. http://www.yso.fi/onto/koko/p97643 = yksityistien käyttörajoitukset
+40. http://www.yso.fi/onto/koko/p97648 = ulkopientareet
+41. http://www.yso.fi/onto/koko/p97649 = kuivatusjärjestelmät
+42. http://www.yso.fi/onto/koko/p97646 = viherkuviot
+43. http://www.yso.fi/onto/koko/p97647 = yksityisteiden tiealueet
+44. http://www.yso.fi/onto/koko/p97651 = niskaojat
+45. http://www.yso.fi/onto/koko/p97652 = yksityinen henkilöliikenne
+46. http://www.yso.fi/onto/koko/p97650 = rautateiden yleissuunnitelmat
+47. http://www.yso.fi/onto/koko/p97655 = ympäristörakenteet
+48. http://www.yso.fi/onto/koko/p97656 = ulkoluiskat
+49. http://www.yso.fi/onto/koko/p97653 = luonnontilaiset alueet
+50. http://www.yso.fi/onto/koko/p97654 = viheralueiden kunnossapitoluokat
+51. http://www.yso.fi/onto/koko/p97659 = kaupallinen matkustajaliikenne
+52. http://www.yso.fi/onto/koko/p97657 = maanteiden yleissuunnitelmat
+53. http://www.yso.fi/onto/koko/p97658 = kasvillisuusalueet
+54. http://www.yso.fi/onto/koko/p97662 = julkinen henkilöliikenne
+55. http://www.yso.fi/onto/koko/p97663 = maantien liitännäisalueet
+56. http://www.yso.fi/onto/koko/p97660 = paahdealueet
+57. http://www.yso.fi/onto/koko/p97661 = lähimetsät
+58. http://www.yso.fi/onto/koko/p97666 = suojaviheralueet
+59. http://www.yso.fi/onto/koko/p97667 = maantien liikennealueet
+60. http://www.yso.fi/onto/koko/p97664 = liikenneväylän hallinnolliset luokat
+61. http://www.yso.fi/onto/koko/p97665 = rautatien palvelualueet
+62. http://www.yso.fi/onto/koko/p97668 = muovirummut
+63. http://www.yso.fi/onto/koko/p97669 = liikenteen käyttöön osoitetut yleiset alueet
+64. http://www.yso.fi/onto/koko/p97670 = raitiovaunukaistat
+65. http://www.yso.fi/onto/koko/p97673 = maisemaniityt
+66. http://www.yso.fi/onto/koko/p97674 = dynaamiset istutukset
+67. http://www.yso.fi/onto/koko/p97671 = yksityistien käyttöoikeus
+68. http://www.yso.fi/onto/koko/p97672 = väyläverkot
+69. http://www.yso.fi/onto/koko/p97677 = tuotantoalueet
+70. http://www.yso.fi/onto/koko/p97678 = maantien tiealueet
+71. http://www.yso.fi/onto/koko/p97675 = rautatien käyttöoikeusalueet
+72. http://www.yso.fi/onto/koko/p97676 = kivirummut
+73. http://www.yso.fi/onto/koko/p97679 = Eurooppatiet
+74. http://www.yso.fi/onto/koko/p97680 = metroradat
+75. http://www.yso.fi/onto/koko/p97681 = linja-autokaistat
+76. http://www.yso.fi/onto/koko/p97684 = lentopaikanpito
+77. http://www.yso.fi/onto/koko/p97685 = päävirtausputket
+78. http://www.yso.fi/onto/koko/p97682 = laskuojat
+79. http://www.yso.fi/onto/koko/p97683 = hulevesirakenteet
+80. http://www.yso.fi/onto/koko/p97608 = historiallinen fantasiakirjallisuus
+81. http://www.yso.fi/onto/koko/p97609 = feelgood-kirjallisuus
+82. http://www.yso.fi/onto/koko/p97606 = slipoverit
+83. http://www.yso.fi/onto/koko/p97607 = kartiolisäketulehdus
+84. http://www.yso.fi/onto/koko/p97600 = rikastushiekka
+85. http://www.yso.fi/onto/koko/p97601 = brakyterapia
+86. http://www.yso.fi/onto/koko/p97604 = kantasolujen luovutus
+87. http://www.yso.fi/onto/koko/p97605 = märkivä hikirauhastulehdus
+88. http://www.yso.fi/onto/koko/p97602 = ultrat (kannattajat)
+89. http://www.yso.fi/onto/koko/p97603 = brunettet
+90. http://www.yso.fi/onto/koko/p97619 = peruspoikkileikkaukset
+91. http://www.yso.fi/onto/koko/p97617 = rinnakkaistiet
+92. http://www.yso.fi/onto/koko/p97618 = betonirummut
+93. http://www.yso.fi/onto/koko/p97611 = luonnonmukaiset viheralueet
+94. http://www.yso.fi/onto/koko/p97612 = viherinventointi
+95. http://www.yso.fi/onto/koko/p97610 = liikenteen viestintäyhteydet
+96. http://www.yso.fi/onto/koko/p97615 = taksikaistat
+97. http://www.yso.fi/onto/koko/p97616 = tulvaputket
+98. http://www.yso.fi/onto/koko/p97613 = pääradat
+99. http://www.yso.fi/onto/koko/p97614 = kestävä ympäristörakentaminen
+100. http://www.yso.fi/onto/koko/p97628 = tulvarummut
+101. http://www.yso.fi/onto/koko/p97629 = varustetilat
+102. http://www.yso.fi/onto/koko/p97622 = meluesteympäristöt
+103. http://www.yso.fi/onto/koko/p97623 = teiden reunat
+104. http://www.yso.fi/onto/koko/p97620 = erotusalueet
+105. http://www.yso.fi/onto/koko/p97621 = katuviheralueet
+106. http://www.yso.fi/onto/koko/p97626 = käyttöniityt
+107. http://www.yso.fi/onto/koko/p97627 = lumitilat
+108. http://www.yso.fi/onto/koko/p97624 = pensasalueet
+109. http://www.yso.fi/onto/koko/p97625 = solmupisteet
+110. http://www.yso.fi/onto/koko/p97630 = rautatien liitännäisalueet
+111. http://www.yso.fi/onto/koko/p97639 = alumiinirummut
+112. http://www.yso.fi/onto/koko/p97633 = ratarummut
+113. http://www.yso.fi/onto/koko/p97634 = tiealuemetsät
+114. http://www.yso.fi/onto/koko/p97631 = avoimet viheralueet
+115. http://www.yso.fi/onto/koko/p97632 = pyöräkadut
+116. http://www.yso.fi/onto/koko/p97637 = pieneläinputket
+117. http://www.yso.fi/onto/koko/p97638 = sivuradat
+118. http://www.yso.fi/onto/koko/p97635 = pieneläinrummut
+119. http://www.yso.fi/onto/koko/p97636 = ulkoilua ja virkistystä varten tarkoitetut viheralueet
+120. http://www.yso.fi/onto/koko/p97640 = kanava-alueet
+121. http://www.yso.fi/onto/koko/p97641 = viheralueen kuntoarviointi
+122. http://www.yso.fi/onto/koko/p97529 = järjestelmäpiirit
+123. http://www.yso.fi/onto/koko/p97523 = flogopiitti
+124. http://www.yso.fi/onto/koko/p97524 = migmatiitit
+125. http://www.yso.fi/onto/koko/p97521 = virtausakut
+126. http://www.yso.fi/onto/koko/p97522 = blasaarit
+127. http://www.yso.fi/onto/koko/p97527 = magnoniikka
+128. http://www.yso.fi/onto/koko/p97528 = korkean lämpötilan suprajohteet
+129. http://www.yso.fi/onto/koko/p97525 = nikkelisulfaatti
+130. http://www.yso.fi/onto/koko/p97526 = fosfiinit
+131. http://www.yso.fi/onto/koko/p97530 = hurrilaiset
+132. http://www.yso.fi/onto/koko/p97531 = metallikompleksit
+133. http://www.yso.fi/onto/koko/p97534 = sukupuolihistoria
+134. http://www.yso.fi/onto/koko/p97535 = katuvalokuvaus
+135. http://www.yso.fi/onto/koko/p97532 = valkopälvi
+136. http://www.yso.fi/onto/koko/p97533 = jauhosavikka
+137. http://www.yso.fi/onto/koko/p97538 = alkuviinit
+138. http://www.yso.fi/onto/koko/p97539 = resuspensio
+139. http://www.yso.fi/onto/koko/p97536 = täysjyvätuotteet
+140. http://www.yso.fi/onto/koko/p97537 = freestyle-rap
+141. http://www.yso.fi/onto/koko/p97541 = kontukimalainen
+142. http://www.yso.fi/onto/koko/p97542 = nekroptoosi
+143. http://www.yso.fi/onto/koko/p97540 = biofortifikaatio
+144. http://www.yso.fi/onto/koko/p97545 = tietokonearkkitehtuuri
+145. http://www.yso.fi/onto/koko/p97546 = hovimiehet
+146. http://www.yso.fi/onto/koko/p97543 = harmaa aine
+147. http://www.yso.fi/onto/koko/p97544 = avaruustalous
+148. http://www.yso.fi/onto/koko/p97549 = jukagiirilaiset kielet
+149. http://www.yso.fi/onto/koko/p97547 = kielelliset taidot
+150. http://www.yso.fi/onto/koko/p97548 = konservatiivinen teologia
+151. http://www.yso.fi/onto/koko/p97552 = seinäkalenterit
+152. http://www.yso.fi/onto/koko/p97553 = ulkoiset tukirangat (apuvälineet)
+153. http://www.yso.fi/onto/koko/p97550 = kirjohylje
+154. http://www.yso.fi/onto/koko/p97551 = valkotöyhtötamariini
+155. http://www.yso.fi/onto/koko/p97556 = avoin suhde
+156. http://www.yso.fi/onto/koko/p97557 = tatuoinnit
+157. http://www.yso.fi/onto/koko/p97554 = vanilja
+158. http://www.yso.fi/onto/koko/p97555 = promootiojulkaisut
+159. http://www.yso.fi/onto/koko/p97558 = tarkenteet (kielitiede)
+160. http://www.yso.fi/onto/koko/p97559 = substantiivilausekkeet
+161. http://www.yso.fi/onto/koko/p97560 = ennakoiva suru
+162. http://www.yso.fi/onto/koko/p97563 = sisältömarkkinointi
+163. http://www.yso.fi/onto/koko/p97564 = kognitiivinen sodankäynti
+164. http://www.yso.fi/onto/koko/p97561 = tunnesyöminen
+165. http://www.yso.fi/onto/koko/p97562 = tyttökalenterit
+166. http://www.yso.fi/onto/koko/p97518 = uiskot
+167. http://www.yso.fi/onto/koko/p97519 = viheralueen kunnossapitoluokat
+168. http://www.yso.fi/onto/koko/p97520 = laskennallinen yhteiskuntatiede
+169. http://www.yso.fi/onto/koko/p97688 = viherhoitokuviot
+170. http://www.yso.fi/onto/koko/p97689 = rautatien liikennealueet
+171. http://www.yso.fi/onto/koko/p97686 = kadunpito
+172. http://www.yso.fi/onto/koko/p97687 = liikenneviheralueet
+173. http://www.yso.fi/onto/koko/p97691 = pyöräily (liikkuminen)
+174. http://www.yso.fi/onto/koko/p97692 = viherhoitoalueet
+175. http://www.yso.fi/onto/koko/p97690 = erotetut sivuojat
+176. http://www.yso.fi/onto/koko/p97695 = maantien tieoikeusalueet
+177. http://www.yso.fi/onto/koko/p97696 = viheraluetieto
+178. http://www.yso.fi/onto/koko/p97693 = tierummut
+179. http://www.yso.fi/onto/koko/p97694 = sisäluiskat
+180. http://www.yso.fi/onto/koko/p97699 = reuna-alueet
+181. http://www.yso.fi/onto/koko/p97697 = työmaatie
+182. http://www.yso.fi/onto/koko/p97698 = liikennettä ohjaavat järjestelmät
+183. http://www.yso.fi/onto/koko/p97721 = kasvillisuusrakenteet
+184. http://www.yso.fi/onto/koko/p97720 = rakennetut viheralueet
+185. http://www.yso.fi/onto/koko/p97707 = liikennetila
+186. http://www.yso.fi/onto/koko/p97708 = satama-alueet (liikennealueet)
+187. http://www.yso.fi/onto/koko/p97705 = perenna-alueet
+188. http://www.yso.fi/onto/koko/p97706 = arvoniityt
+189. http://www.yso.fi/onto/koko/p97709 = sivuojarummut
+190. http://www.yso.fi/onto/koko/p97700 = nurmialueet (ihmisen määrittämät alueet)
+191. http://www.yso.fi/onto/koko/p97703 = pääraiteet
+192. http://www.yso.fi/onto/koko/p97704 = mitoitusnopeus
+193. http://www.yso.fi/onto/koko/p97701 = komposiittirummut
+194. http://www.yso.fi/onto/koko/p97702 = kausikasvit
+195. http://www.yso.fi/onto/koko/p97718 = vaihettumisviheralueet
+196. http://www.yso.fi/onto/koko/p97719 = arvometsät
+197. http://www.yso.fi/onto/koko/p97716 = liikenneväylän toiminnalliset luokat
+198. http://www.yso.fi/onto/koko/p97717 = mikroliikkuminen
+199. http://www.yso.fi/onto/koko/p97710 = joukkoliikennekadut
+200. http://www.yso.fi/onto/koko/p97711 = teräsrummut
+201. http://www.yso.fi/onto/koko/p97714 = sivuojat
+202. http://www.yso.fi/onto/koko/p97715 = sisäpientareet
+203. http://www.yso.fi/onto/koko/p97712 = kävelyn ja pyöräilyn väylät
+204. http://www.yso.fi/onto/koko/p97713 = rumpuputket
+205. http://www.yso.fi/onto/koko/p93514 = majakkalaivat
 Uudet KOKO-URI-vastaavuudet kirjoitettu tiedostoon kokoUriVastaavuudet-test.txt
 luetaan malli sisään.
-13:36:32.938 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-skos.ttl
-13:36:32.938 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-skos.ttl (LocatorFile)
+11:04:38.545 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Not mapped: ../Finto-data/vocabularies/koko/koko-skos.ttl
+11:04:38.546 [main] DEBUG org.apache.jena.riot.system.stream.StreamManager -- Found: ../Finto-data/vocabularies/koko/koko-skos.ttl (LocatorFile)
 malli luettu sisään.
-Labelin perusteella romautettiin 3051.
+Labelin perusteella romautettiin 3053.
