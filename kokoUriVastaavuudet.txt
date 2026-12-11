@@ -1520,6 +1520,7 @@ http://www.yso.fi/onto/tero/D053118 http://www.yso.fi/onto/koko/p55620
 http://www.yso.fi/onto/yso/p20098 http://www.yso.fi/onto/koko/p13860
 http://www.yso.fi/onto/tero/D053124 http://www.yso.fi/onto/koko/p55368
 http://www.yso.fi/onto/yso/p20099 http://www.yso.fi/onto/koko/p14388
+http://www.yso.fi/onto/tero/D053125 http://www.yso.fi/onto/koko/p97771 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p20094 http://www.yso.fi/onto/koko/p2862
 http://www.yso.fi/onto/yso/p20095 http://www.yso.fi/onto/koko/p3514
 http://www.yso.fi/onto/yso/p20096 http://www.yso.fi/onto/koko/p33582
@@ -2274,6 +2275,7 @@ http://www.yso.fi/onto/tero/p9691 http://www.yso.fi/onto/koko/p10043
 http://www.yso.fi/onto/tero/p9692 http://www.yso.fi/onto/koko/p363
 http://www.yso.fi/onto/tero/p9693 http://www.yso.fi/onto/koko/p5751
 http://www.yso.fi/onto/liito/p10314 http://www.yso.fi/onto/koko/p75876
+http://www.yso.fi/onto/tero/T01254 http://www.yso.fi/onto/koko/p13020
 http://www.yso.fi/onto/liito/p10315 http://www.yso.fi/onto/koko/p55994
 http://www.yso.fi/onto/liito/p10316 http://www.yso.fi/onto/koko/p89206
 http://www.yso.fi/onto/liito/p10317 http://www.yso.fi/onto/koko/p53786
@@ -40102,6 +40104,7 @@ http://www.yso.fi/onto/yso/p41032 http://www.yso.fi/onto/koko/p97248 2025-12-16T
 http://www.yso.fi/onto/yso/p41031 http://www.yso.fi/onto/koko/p97249 2025-12-16T11:27:01
 http://www.yso.fi/onto/yso/p41034 http://www.yso.fi/onto/koko/p97250 2025-12-16T11:27:01
 http://www.yso.fi/onto/yso/p16366 http://www.yso.fi/onto/koko/p9160
+http://www.yso.fi/onto/yso/p41322 http://www.yso.fi/onto/koko/p97806 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16365 http://www.yso.fi/onto/koko/p15759
 http://www.yso.fi/onto/yso/p41321 http://www.yso.fi/onto/koko/p97520 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p41324 http://www.yso.fi/onto/koko/p97521 2026-10-23T11:02:35
@@ -40109,12 +40112,14 @@ http://www.yso.fi/onto/yso/p16367 http://www.yso.fi/onto/koko/p10597
 http://www.yso.fi/onto/yso/p41323 http://www.yso.fi/onto/koko/p97522 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p41326 http://www.yso.fi/onto/koko/p97523 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p16369 http://www.yso.fi/onto/koko/p13333
+http://www.yso.fi/onto/yso/p41325 http://www.yso.fi/onto/koko/p97807 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p41328 http://www.yso.fi/onto/koko/p97524 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p41327 http://www.yso.fi/onto/koko/p97525 2026-10-23T11:02:35
 http://www.yso.fi/onto/tero/p2720 http://www.yso.fi/onto/koko/p59984
 http://www.yso.fi/onto/tero/p2722 http://www.yso.fi/onto/koko/p32454
 http://www.yso.fi/onto/tero/p2721 http://www.yso.fi/onto/koko/p36935
 http://www.yso.fi/onto/tero/p2724 http://www.yso.fi/onto/koko/p17024
+http://www.yso.fi/onto/yso/p41320 http://www.yso.fi/onto/koko/p97808 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2723 http://www.yso.fi/onto/koko/p31072
 http://www.yso.fi/onto/tero/p2715 http://www.yso.fi/onto/koko/p25311
 http://www.yso.fi/onto/tero/p2714 http://www.yso.fi/onto/koko/p33679
@@ -40140,14 +40145,19 @@ http://www.yso.fi/onto/yso/p16355 http://www.yso.fi/onto/koko/p1456
 http://www.yso.fi/onto/yso/p41333 http://www.yso.fi/onto/koko/p97527 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p16354 http://www.yso.fi/onto/koko/p37084
 http://www.yso.fi/onto/yso/p41332 http://www.yso.fi/onto/koko/p97528 2026-10-23T11:02:35
+http://www.yso.fi/onto/yso/p41335 http://www.yso.fi/onto/koko/p97809 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16356 http://www.yso.fi/onto/koko/p2990
 http://www.yso.fi/onto/yso/p41334 http://www.yso.fi/onto/koko/p97529 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p16359 http://www.yso.fi/onto/koko/p32337
+http://www.yso.fi/onto/yso/p41337 http://www.yso.fi/onto/koko/p97810 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16358 http://www.yso.fi/onto/koko/p32327
+http://www.yso.fi/onto/yso/p41336 http://www.yso.fi/onto/koko/p97811 2026-12-11T12:59:34
+http://www.yso.fi/onto/yso/p41339 http://www.yso.fi/onto/koko/p97812 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p41338 http://www.yso.fi/onto/koko/p97530 2026-10-23T11:02:35
 http://www.yso.fi/onto/tero/p2711 http://www.yso.fi/onto/koko/p177
 http://www.yso.fi/onto/tero/p2710 http://www.yso.fi/onto/koko/p36426
 http://www.yso.fi/onto/tero/p2713 http://www.yso.fi/onto/koko/p36552
+http://www.yso.fi/onto/yso/p41331 http://www.yso.fi/onto/koko/p97813 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2712 http://www.yso.fi/onto/koko/p15593
 http://www.yso.fi/onto/yso/p41330 http://www.yso.fi/onto/koko/p97531 2026-10-23T11:02:35
 http://www.yso.fi/onto/tero/p2704 http://www.yso.fi/onto/koko/p11103
@@ -40170,10 +40180,13 @@ http://www.yso.fi/onto/yso/p16361 http://www.yso.fi/onto/koko/p31025
 http://www.yso.fi/onto/yso/p16364 http://www.yso.fi/onto/koko/p25074
 http://www.yso.fi/onto/yso/p16363 http://www.yso.fi/onto/koko/p36645
 http://www.yso.fi/onto/yso/p16344 http://www.yso.fi/onto/koko/p25177
+http://www.yso.fi/onto/yso/p41344 http://www.yso.fi/onto/koko/p32603
 http://www.yso.fi/onto/yso/p16343 http://www.yso.fi/onto/koko/p113
 http://www.yso.fi/onto/yso/p41343 http://www.yso.fi/onto/koko/p92304
 http://www.yso.fi/onto/yso/p16346 http://www.yso.fi/onto/koko/p31833
+http://www.yso.fi/onto/yso/p41346 http://www.yso.fi/onto/koko/p97814 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16345 http://www.yso.fi/onto/koko/p12329
+http://www.yso.fi/onto/yso/p41345 http://www.yso.fi/onto/koko/p47761
 http://www.yso.fi/onto/yso/p16348 http://www.yso.fi/onto/koko/p13861
 http://www.yso.fi/onto/yso/p41348 http://www.yso.fi/onto/koko/p97532 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p16347 http://www.yso.fi/onto/koko/p31422
@@ -40183,23 +40196,31 @@ http://www.yso.fi/onto/yso/p41349 http://www.yso.fi/onto/koko/p86852
 http://www.yso.fi/onto/tero/p2700 http://www.yso.fi/onto/koko/p35630
 http://www.yso.fi/onto/yso/p41340 http://www.yso.fi/onto/koko/p97534 2026-10-23T11:02:35
 http://www.yso.fi/onto/tero/p2702 http://www.yso.fi/onto/koko/p9460
+http://www.yso.fi/onto/yso/p41342 http://www.yso.fi/onto/koko/p55720
 http://www.yso.fi/onto/tero/p2701 http://www.yso.fi/onto/koko/p6515
+http://www.yso.fi/onto/yso/p41341 http://www.yso.fi/onto/koko/p97815 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16351 http://www.yso.fi/onto/koko/p55385
 http://www.yso.fi/onto/yso/p16350 http://www.yso.fi/onto/koko/p95780 2024-06-27T19:02:32
 http://www.yso.fi/onto/yso/p16353 http://www.yso.fi/onto/koko/p444
 http://www.yso.fi/onto/yso/p16352 http://www.yso.fi/onto/koko/p36161
 http://www.yso.fi/onto/yso/p16333 http://www.yso.fi/onto/koko/p7805
+http://www.yso.fi/onto/yso/p41355 http://www.yso.fi/onto/koko/p97816 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16332 http://www.yso.fi/onto/koko/p16386
+http://www.yso.fi/onto/yso/p41354 http://www.yso.fi/onto/koko/p97817 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16335 http://www.yso.fi/onto/koko/p6665
+http://www.yso.fi/onto/yso/p41357 http://www.yso.fi/onto/koko/p97818 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16334 http://www.yso.fi/onto/koko/p6780
 http://www.yso.fi/onto/yso/p41356 http://www.yso.fi/onto/koko/p97535 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p16337 http://www.yso.fi/onto/koko/p671
+http://www.yso.fi/onto/yso/p41359 http://www.yso.fi/onto/koko/p97819 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16336 http://www.yso.fi/onto/koko/p8944
 http://www.yso.fi/onto/yso/p41358 http://www.yso.fi/onto/koko/p97536 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p16339 http://www.yso.fi/onto/koko/p18224
 http://www.yso.fi/onto/yso/p16338 http://www.yso.fi/onto/koko/p31675
 http://www.yso.fi/onto/yso/p41351 http://www.yso.fi/onto/koko/p97537 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p41350 http://www.yso.fi/onto/koko/p97538 2026-10-23T11:02:35
+http://www.yso.fi/onto/yso/p41353 http://www.yso.fi/onto/koko/p97820 2026-12-11T12:59:34
+http://www.yso.fi/onto/yso/p41352 http://www.yso.fi/onto/koko/p97821 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16340 http://www.yso.fi/onto/koko/p36302
 http://www.yso.fi/onto/yso/p16342 http://www.yso.fi/onto/koko/p95816 2024-06-27T19:02:32
 http://www.yso.fi/onto/yso/p16341 http://www.yso.fi/onto/koko/p33227
@@ -40252,12 +40273,17 @@ http://www.yso.fi/onto/tsr/p7529 http://www.yso.fi/onto/koko/p67198
 http://www.yso.fi/onto/yso/p16397 http://www.yso.fi/onto/koko/p33773
 http://www.yso.fi/onto/yso/p16396 http://www.yso.fi/onto/koko/p4667
 http://www.yso.fi/onto/yso/p16377 http://www.yso.fi/onto/koko/p11821
+http://www.yso.fi/onto/yso/p41311 http://www.yso.fi/onto/koko/p97822 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16376 http://www.yso.fi/onto/koko/p35678
 http://www.yso.fi/onto/yso/p41310 http://www.yso.fi/onto/koko/p74321
 http://www.yso.fi/onto/yso/p16379 http://www.yso.fi/onto/koko/p16697
+http://www.yso.fi/onto/yso/p41313 http://www.yso.fi/onto/koko/p97823 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16378 http://www.yso.fi/onto/koko/p2746
+http://www.yso.fi/onto/yso/p41312 http://www.yso.fi/onto/koko/p97824 2026-12-11T12:59:34
+http://www.yso.fi/onto/yso/p41315 http://www.yso.fi/onto/koko/p97825 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p41314 http://www.yso.fi/onto/koko/p97542 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p41317 http://www.yso.fi/onto/koko/p97543 2026-10-23T11:02:35
+http://www.yso.fi/onto/yso/p41316 http://www.yso.fi/onto/koko/p97826 2026-12-11T12:59:34
 http://www.yso.fi/onto/tsr/p7530 http://www.yso.fi/onto/koko/p65659
 http://www.yso.fi/onto/tsr/p7533 http://www.yso.fi/onto/koko/p66249
 http://www.yso.fi/onto/tsr/p7532 http://www.yso.fi/onto/koko/p3242
@@ -40265,7 +40291,9 @@ http://www.yso.fi/onto/tsr/p7535 http://www.yso.fi/onto/koko/p33011
 http://www.yso.fi/onto/tsr/p7534 http://www.yso.fi/onto/koko/p33497
 http://www.yso.fi/onto/yso/p16380 http://www.yso.fi/onto/koko/p3
 http://www.yso.fi/onto/tsr/p7537 http://www.yso.fi/onto/koko/p55920
+http://www.yso.fi/onto/yso/p41319 http://www.yso.fi/onto/koko/p97827 2026-12-11T12:59:34
 http://www.yso.fi/onto/tsr/p7536 http://www.yso.fi/onto/koko/p68600
+http://www.yso.fi/onto/yso/p41318 http://www.yso.fi/onto/koko/p97828 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p16382 http://www.yso.fi/onto/koko/p3086
 http://www.yso.fi/onto/tsr/p7539 http://www.yso.fi/onto/koko/p82397
 http://www.yso.fi/onto/yso/p16381 http://www.yso.fi/onto/koko/p43073
@@ -40558,7 +40586,9 @@ http://www.yso.fi/onto/tero/p2776 http://www.yso.fi/onto/koko/p14922
 http://www.yso.fi/onto/tero/p2779 http://www.yso.fi/onto/koko/p17679
 http://www.yso.fi/onto/tero/p2778 http://www.yso.fi/onto/koko/p49174
 http://www.yso.fi/onto/tero/p2769 http://www.yso.fi/onto/koko/p34020
+http://www.yso.fi/onto/yso/p41366 http://www.yso.fi/onto/koko/p97829 2026-12-11T12:59:34
 http://www.yso.fi/onto/liito/p5127 http://www.yso.fi/onto/koko/p55320
+http://www.yso.fi/onto/yso/p41365 http://www.yso.fi/onto/koko/p97830 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p41368 http://www.yso.fi/onto/koko/p54926
 http://www.yso.fi/onto/yso/p41367 http://www.yso.fi/onto/koko/p97544 2026-10-23T11:02:35
 http://www.yso.fi/onto/yso/p41369 http://www.yso.fi/onto/koko/p97545 2026-10-23T11:02:35
@@ -40575,10 +40605,13 @@ http://www.yso.fi/onto/tero/p2766 http://www.yso.fi/onto/koko/p57483
 http://www.yso.fi/onto/yso/p41362 http://www.yso.fi/onto/koko/p97547 2026-10-23T11:02:35
 http://www.yso.fi/onto/juho/p1225 http://www.yso.fi/onto/koko/p6806 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2765 http://www.yso.fi/onto/koko/p31065
+http://www.yso.fi/onto/yso/p41361 http://www.yso.fi/onto/koko/p97831 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p1228 http://www.yso.fi/onto/koko/p5612 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2768 http://www.yso.fi/onto/koko/p725
+http://www.yso.fi/onto/yso/p41364 http://www.yso.fi/onto/koko/p97832 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p1227 http://www.yso.fi/onto/koko/p14476 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2767 http://www.yso.fi/onto/koko/p13878
+http://www.yso.fi/onto/yso/p41363 http://www.yso.fi/onto/koko/p97833 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p1233 http://www.yso.fi/onto/koko/p16022 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2759 http://www.yso.fi/onto/koko/p25165
 http://www.yso.fi/onto/juho/p1232 http://www.yso.fi/onto/koko/p33801 2012-10-15T00:00:00
@@ -40588,18 +40621,26 @@ http://www.yso.fi/onto/juho/p1234 http://www.yso.fi/onto/koko/p17553 2012-10-15T
 http://www.yso.fi/onto/juho/p1231 http://www.yso.fi/onto/koko/p89247 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p1230 http://www.yso.fi/onto/koko/p89246 2012-10-15T00:00:00
 http://www.yso.fi/onto/liito/p5117 http://www.yso.fi/onto/koko/p31431
+http://www.yso.fi/onto/yso/p41377 http://www.yso.fi/onto/koko/p97834 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p41376 http://www.yso.fi/onto/koko/p97548 2026-10-23T11:02:35
+http://www.yso.fi/onto/yso/p41379 http://www.yso.fi/onto/koko/p97835 2026-12-11T12:59:34
+http://www.yso.fi/onto/yso/p41378 http://www.yso.fi/onto/koko/p97836 2026-12-11T12:59:34
 http://www.yso.fi/onto/liito/p5112 http://www.yso.fi/onto/koko/p35855
 http://www.yso.fi/onto/tero/p2751 http://www.yso.fi/onto/koko/p16274
 http://www.yso.fi/onto/tero/p2750 http://www.yso.fi/onto/koko/p7698
 http://www.yso.fi/onto/tero/p2753 http://www.yso.fi/onto/koko/p25163
+http://www.yso.fi/onto/yso/p41371 http://www.yso.fi/onto/koko/p97837 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2752 http://www.yso.fi/onto/koko/p33266
 http://www.yso.fi/onto/juho/p1237 http://www.yso.fi/onto/koko/p3562 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2755 http://www.yso.fi/onto/koko/p8340
+http://www.yso.fi/onto/yso/p41373 http://www.yso.fi/onto/koko/p58547
 http://www.yso.fi/onto/tero/p2754 http://www.yso.fi/onto/koko/p3888
+http://www.yso.fi/onto/yso/p41372 http://www.yso.fi/onto/koko/p97838 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p1239 http://www.yso.fi/onto/koko/p34811 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2757 http://www.yso.fi/onto/koko/p35176
+http://www.yso.fi/onto/yso/p41375 http://www.yso.fi/onto/koko/p97839 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2756 http://www.yso.fi/onto/koko/p15884
+http://www.yso.fi/onto/yso/p41374 http://www.yso.fi/onto/koko/p97840 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2748 http://www.yso.fi/onto/koko/p5445
 http://www.yso.fi/onto/juho/p1243 http://www.yso.fi/onto/koko/p9122 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2747 http://www.yso.fi/onto/koko/p16449
@@ -40608,15 +40649,24 @@ http://www.yso.fi/onto/tero/p2749 http://www.yso.fi/onto/koko/p8023
 http://www.yso.fi/onto/juho/p1240 http://www.yso.fi/onto/koko/p57281 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p1242 http://www.yso.fi/onto/koko/p775 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p1241 http://www.yso.fi/onto/koko/p7617 2012-10-15T00:00:00
+http://www.yso.fi/onto/yso/p41388 http://www.yso.fi/onto/koko/p51158
+http://www.yso.fi/onto/yso/p41387 http://www.yso.fi/onto/koko/p50709
+http://www.yso.fi/onto/yso/p41389 http://www.yso.fi/onto/koko/p97841 2026-12-11T12:59:34
 http://www.yso.fi/onto/liito/p5147 http://www.yso.fi/onto/koko/p2595
 http://www.yso.fi/onto/liito/p5142 http://www.yso.fi/onto/koko/p12087
 http://www.yso.fi/onto/tero/p2740 http://www.yso.fi/onto/koko/p31877
 http://www.yso.fi/onto/tero/p2742 http://www.yso.fi/onto/koko/p48294
+http://www.yso.fi/onto/yso/p41382 http://www.yso.fi/onto/koko/p97842 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2741 http://www.yso.fi/onto/koko/p34323
+http://www.yso.fi/onto/yso/p41381 http://www.yso.fi/onto/koko/p97843 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2744 http://www.yso.fi/onto/koko/p9931
+http://www.yso.fi/onto/yso/p41384 http://www.yso.fi/onto/koko/p50122
 http://www.yso.fi/onto/tero/p2743 http://www.yso.fi/onto/koko/p15833
+http://www.yso.fi/onto/yso/p41383 http://www.yso.fi/onto/koko/p97844 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2746 http://www.yso.fi/onto/koko/p8248
+http://www.yso.fi/onto/yso/p41386 http://www.yso.fi/onto/koko/p74664
 http://www.yso.fi/onto/tero/p2745 http://www.yso.fi/onto/koko/p8472
+http://www.yso.fi/onto/yso/p41385 http://www.yso.fi/onto/koko/p97845 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p1255 http://www.yso.fi/onto/koko/p30653 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p2737 http://www.yso.fi/onto/koko/p32160
 http://www.yso.fi/onto/tero/p2736 http://www.yso.fi/onto/koko/p33123
@@ -40625,12 +40675,17 @@ http://www.yso.fi/onto/tero/p2739 http://www.yso.fi/onto/koko/p32199
 http://www.yso.fi/onto/tero/p2738 http://www.yso.fi/onto/koko/p31238
 http://www.yso.fi/onto/juho/p1253 http://www.yso.fi/onto/koko/p5889 2012-10-15T00:00:00
 http://www.yso.fi/onto/liito/p5137 http://www.yso.fi/onto/koko/p11519
+http://www.yso.fi/onto/yso/p41391 http://www.yso.fi/onto/koko/p50471
+http://www.yso.fi/onto/yso/p41390 http://www.yso.fi/onto/koko/p97846 2026-12-11T12:59:34
 http://www.yso.fi/onto/liito/p5132 http://www.yso.fi/onto/koko/p68051
 http://www.yso.fi/onto/tero/p2730 http://www.yso.fi/onto/koko/p11245
 http://www.yso.fi/onto/tero/p2733 http://www.yso.fi/onto/koko/p280
+http://www.yso.fi/onto/yso/p41395 http://www.yso.fi/onto/koko/p97847 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2732 http://www.yso.fi/onto/koko/p36932
+http://www.yso.fi/onto/yso/p41394 http://www.yso.fi/onto/koko/p97848 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2735 http://www.yso.fi/onto/koko/p36522
 http://www.yso.fi/onto/tero/p2734 http://www.yso.fi/onto/koko/p25246
+http://www.yso.fi/onto/yso/p41396 http://www.yso.fi/onto/koko/p97849 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p2726 http://www.yso.fi/onto/koko/p34992
 http://www.yso.fi/onto/tero/p2725 http://www.yso.fi/onto/koko/p13517
 http://www.yso.fi/onto/tero/p2728 http://www.yso.fi/onto/koko/p10081
@@ -60910,7 +60965,11 @@ http://www.yso.fi/onto/oma/p958 http://www.yso.fi/onto/koko/p52813
 http://www.yso.fi/onto/oma/p957 http://www.yso.fi/onto/koko/p93713 2022-10-07T17:00:07
 http://www.yso.fi/onto/oma/p959 http://www.yso.fi/onto/koko/p81119
 http://www.yso.fi/onto/tero/TTL1457 http://www.yso.fi/onto/koko/p71624
+http://www.yso.fi/onto/mao/p11617 http://www.yso.fi/onto/koko/p97850 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11616 http://www.yso.fi/onto/koko/p97851 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11619 http://www.yso.fi/onto/koko/p97852 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1458 http://www.yso.fi/onto/koko/p59614
+http://www.yso.fi/onto/mao/p11618 http://www.yso.fi/onto/koko/p97853 2026-12-11T12:59:34
 http://www.yso.fi/onto/mao/p11613 http://www.yso.fi/onto/koko/p97287 2025-12-16T11:27:01
 http://www.yso.fi/onto/mao/p11612 http://www.yso.fi/onto/koko/p97288 2025-12-16T11:27:01
 http://www.yso.fi/onto/tero/TTL1455 http://www.yso.fi/onto/koko/p53338
@@ -60934,9 +60993,17 @@ http://www.yso.fi/onto/oma/p924 http://www.yso.fi/onto/koko/p73192
 http://www.yso.fi/onto/oma/p927 http://www.yso.fi/onto/koko/p54017
 http://www.yso.fi/onto/oma/p926 http://www.yso.fi/onto/koko/p59296
 http://www.yso.fi/onto/oma/p929 http://www.yso.fi/onto/koko/p35008
+http://www.yso.fi/onto/mao/p11628 http://www.yso.fi/onto/koko/p97854 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1489 http://www.yso.fi/onto/koko/p63635
 http://www.yso.fi/onto/oma/p928 http://www.yso.fi/onto/koko/p61301
+http://www.yso.fi/onto/mao/p11629 http://www.yso.fi/onto/koko/p97855 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1486 http://www.yso.fi/onto/koko/p56745
+http://www.yso.fi/onto/mao/p11624 http://www.yso.fi/onto/koko/p97856 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11623 http://www.yso.fi/onto/koko/p97857 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11626 http://www.yso.fi/onto/koko/p97858 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11625 http://www.yso.fi/onto/koko/p97859 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11620 http://www.yso.fi/onto/koko/p97860 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11622 http://www.yso.fi/onto/koko/p97861 2026-12-11T12:59:34
 http://www.yso.fi/onto/oma/p941 http://www.yso.fi/onto/koko/p3316
 http://www.yso.fi/onto/oma/p940 http://www.yso.fi/onto/koko/p34094 2023-05-17T12:32:00
 http://www.yso.fi/onto/oma/p943 http://www.yso.fi/onto/koko/p93730 2022-10-07T17:00:07
@@ -60947,11 +61014,21 @@ http://www.yso.fi/onto/oma/p936 http://www.yso.fi/onto/koko/p48202
 http://www.yso.fi/onto/oma/p935 http://www.yso.fi/onto/koko/p33866
 http://www.yso.fi/onto/oma/p938 http://www.yso.fi/onto/koko/p58995
 http://www.yso.fi/onto/oma/p937 http://www.yso.fi/onto/koko/p85037
+http://www.yso.fi/onto/mao/p11639 http://www.yso.fi/onto/koko/p97862 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1478 http://www.yso.fi/onto/koko/p45600
 http://www.yso.fi/onto/oma/p939 http://www.yso.fi/onto/koko/p50656
+http://www.yso.fi/onto/mao/p11638 http://www.yso.fi/onto/koko/p97863 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11635 http://www.yso.fi/onto/koko/p97864 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11634 http://www.yso.fi/onto/koko/p97865 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1477 http://www.yso.fi/onto/koko/p57664
+http://www.yso.fi/onto/mao/p11637 http://www.yso.fi/onto/koko/p97866 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11636 http://www.yso.fi/onto/koko/p97867 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1471 http://www.yso.fi/onto/koko/p54623
+http://www.yso.fi/onto/mao/p11631 http://www.yso.fi/onto/koko/p97868 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1470 http://www.yso.fi/onto/koko/p64131
+http://www.yso.fi/onto/mao/p11630 http://www.yso.fi/onto/koko/p97869 2026-12-11T12:59:34
+http://www.yso.fi/onto/mao/p11633 http://www.yso.fi/onto/koko/p70261
+http://www.yso.fi/onto/mao/p11632 http://www.yso.fi/onto/koko/p97870 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/TTL1260 http://www.yso.fi/onto/koko/p64961
 http://www.yso.fi/onto/oma/p910 http://www.yso.fi/onto/koko/p16699
 http://www.yso.fi/onto/oma/p912 http://www.yso.fi/onto/koko/p93736 2022-10-07T17:00:07
@@ -65053,8 +65130,10 @@ http://www.yso.fi/onto/tero/TNR2630 http://www.yso.fi/onto/koko/p13321
 http://www.yso.fi/onto/mesh/D010051 http://www.yso.fi/onto/koko/p4049
 http://www.yso.fi/onto/juho/p2619 http://www.yso.fi/onto/koko/p2761 2012-10-15T00:00:00
 http://www.yso.fi/onto/afo/p2432 http://www.yso.fi/onto/koko/p45004 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/TNR2632 http://www.yso.fi/onto/koko/p97871 2026-12-11T12:59:34
 http://www.yso.fi/onto/mesh/D010053 http://www.yso.fi/onto/koko/p59279
 http://www.yso.fi/onto/afo/p2431 http://www.yso.fi/onto/koko/p46268 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/TNR2631 http://www.yso.fi/onto/koko/p97872 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p2616 http://www.yso.fi/onto/koko/p14079 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p2615 http://www.yso.fi/onto/koko/p64172 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p2618 http://www.yso.fi/onto/koko/p1340 2012-10-15T00:00:00
@@ -70546,12 +70625,19 @@ http://www.yso.fi/onto/oma/p77 http://www.yso.fi/onto/koko/p36362
 http://www.yso.fi/onto/oma/p74 http://www.yso.fi/onto/koko/p31369
 http://www.yso.fi/onto/oma/p75 http://www.yso.fi/onto/koko/p42616 2023-05-17T12:32:00
 http://www.yso.fi/onto/afo/p5320 http://www.yso.fi/onto/koko/p32171 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/t33244 http://www.yso.fi/onto/koko/p97722 2026-12-11T12:59:34
 http://www.yso.fi/onto/afo/p5321 http://www.yso.fi/onto/koko/p14888 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/t33245 http://www.yso.fi/onto/koko/p97723 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33242 http://www.yso.fi/onto/koko/p97724 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33243 http://www.yso.fi/onto/koko/p97725 2026-12-11T12:59:34
 http://www.yso.fi/onto/mesh/D006331 http://www.yso.fi/onto/koko/p36426
 http://www.yso.fi/onto/afo/p5324 http://www.yso.fi/onto/koko/p44762 2012-10-15T00:00:00
 http://www.yso.fi/onto/afo/p5325 http://www.yso.fi/onto/koko/p45373 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/t33249 http://www.yso.fi/onto/koko/p97726 2026-12-11T12:59:34
 http://www.yso.fi/onto/afo/p5322 http://www.yso.fi/onto/koko/p31498 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/t33246 http://www.yso.fi/onto/koko/p97727 2026-12-11T12:59:34
 http://www.yso.fi/onto/afo/p5323 http://www.yso.fi/onto/koko/p2536 2012-10-15T00:00:00
+http://www.yso.fi/onto/tero/t33247 http://www.yso.fi/onto/koko/p97728 2026-12-11T12:59:34
 http://www.yso.fi/onto/mesh/D006333 http://www.yso.fi/onto/koko/p8013
 http://www.yso.fi/onto/mesh/D006339 http://www.yso.fi/onto/koko/p71416
 http://www.yso.fi/onto/tero/p12641 http://www.yso.fi/onto/koko/p35056
@@ -70571,6 +70657,8 @@ http://www.yso.fi/onto/afo/p5315 http://www.yso.fi/onto/koko/p46365 2012-10-15T0
 http://www.yso.fi/onto/tero/p12644 http://www.yso.fi/onto/koko/p31084
 http://www.yso.fi/onto/afo/p5316 http://www.yso.fi/onto/koko/p46184 2012-10-15T00:00:00
 http://www.yso.fi/onto/tero/p12649 http://www.yso.fi/onto/koko/p9392
+http://www.yso.fi/onto/tero/t33240 http://www.yso.fi/onto/koko/p97729 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33241 http://www.yso.fi/onto/koko/p97730 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p12647 http://www.yso.fi/onto/koko/p18502
 http://www.yso.fi/onto/tsr/p10677 http://www.yso.fi/onto/koko/p71104
 http://www.yso.fi/onto/afo/p5319 http://www.yso.fi/onto/koko/p47024 2012-10-15T00:00:00
@@ -70611,11 +70699,13 @@ http://www.yso.fi/onto/mao/p6899 http://www.yso.fi/onto/koko/p75934 2016-06-01T0
 http://www.yso.fi/onto/afo/p5327 http://www.yso.fi/onto/koko/p48500 2012-10-15T00:00:00
 http://www.yso.fi/onto/tsr/p10685 http://www.yso.fi/onto/koko/p8242
 http://www.yso.fi/onto/tero/p12638 http://www.yso.fi/onto/koko/p30939
+http://www.yso.fi/onto/tero/t33251 http://www.yso.fi/onto/koko/p97731 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p12639 http://www.yso.fi/onto/koko/p18531
 http://www.yso.fi/onto/tero/p12636 http://www.yso.fi/onto/koko/p24900
 http://www.yso.fi/onto/tsr/p10688 http://www.yso.fi/onto/koko/p65392
 http://www.yso.fi/onto/tero/p12637 http://www.yso.fi/onto/koko/p62484
 http://www.yso.fi/onto/tsr/p10689 http://www.yso.fi/onto/koko/p71427
+http://www.yso.fi/onto/tero/t33250 http://www.yso.fi/onto/koko/p97732 2026-12-11T12:59:34
 http://www.yso.fi/onto/afo/p5342 http://www.yso.fi/onto/koko/p33634 2012-10-15T00:00:00
 http://www.yso.fi/onto/afo/p5343 http://www.yso.fi/onto/koko/p46854 2012-10-15T00:00:00
 http://www.yso.fi/onto/mao/p6882 http://www.yso.fi/onto/koko/p75917 2016-06-01T00:00:00
@@ -70911,56 +71001,84 @@ http://www.yso.fi/onto/tero/p5365 http://www.yso.fi/onto/koko/p30703
 http://www.yso.fi/onto/tero/p5368 http://www.yso.fi/onto/koko/p32344
 http://www.yso.fi/onto/tero/p5369 http://www.yso.fi/onto/koko/p31132
 http://www.yso.fi/onto/tero/p5351 http://www.yso.fi/onto/koko/p32275
+http://www.yso.fi/onto/tero/t33200 http://www.yso.fi/onto/koko/p97733 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5352 http://www.yso.fi/onto/koko/p197
+http://www.yso.fi/onto/tero/t33201 http://www.yso.fi/onto/koko/p97734 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3799 http://www.yso.fi/onto/koko/p33417
 http://www.yso.fi/onto/tero/p5350 http://www.yso.fi/onto/koko/p32315
 http://www.yso.fi/onto/tero/p5355 http://www.yso.fi/onto/koko/p15536
+http://www.yso.fi/onto/tero/t33204 http://www.yso.fi/onto/koko/p97735 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5356 http://www.yso.fi/onto/koko/p14574
+http://www.yso.fi/onto/tero/t33205 http://www.yso.fi/onto/koko/p97736 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5353 http://www.yso.fi/onto/koko/p25483
 http://www.yso.fi/onto/tero/p5354 http://www.yso.fi/onto/koko/p10436
+http://www.yso.fi/onto/tero/t33203 http://www.yso.fi/onto/koko/p97737 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3793 http://www.yso.fi/onto/koko/p30517
 http://www.yso.fi/onto/tero/p5359 http://www.yso.fi/onto/koko/p14079
+http://www.yso.fi/onto/tero/t33208 http://www.yso.fi/onto/koko/p97738 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33209 http://www.yso.fi/onto/koko/p97739 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3791 http://www.yso.fi/onto/koko/p13653
 http://www.yso.fi/onto/tero/p5357 http://www.yso.fi/onto/koko/p6711
+http://www.yso.fi/onto/tero/t33206 http://www.yso.fi/onto/koko/p97740 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5358 http://www.yso.fi/onto/koko/p16448
 http://www.yso.fi/onto/kauno/p3792 http://www.yso.fi/onto/koko/p49946
+http://www.yso.fi/onto/tero/t33207 http://www.yso.fi/onto/koko/p97741 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3797 http://www.yso.fi/onto/koko/p31473
 http://www.yso.fi/onto/kauno/p3798 http://www.yso.fi/onto/koko/p6690
 http://www.yso.fi/onto/kauno/p3795 http://www.yso.fi/onto/koko/p49933
 http://www.yso.fi/onto/kauno/p3790 http://www.yso.fi/onto/koko/p9599
 http://www.yso.fi/onto/tero/p5340 http://www.yso.fi/onto/koko/p30922
+http://www.yso.fi/onto/tero/t33211 http://www.yso.fi/onto/koko/p97742 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5341 http://www.yso.fi/onto/koko/p6400
+http://www.yso.fi/onto/tero/t33212 http://www.yso.fi/onto/koko/p97743 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3788 http://www.yso.fi/onto/koko/p6923
 http://www.yso.fi/onto/kauno/p3789 http://www.yso.fi/onto/koko/p50381
+http://www.yso.fi/onto/tero/t33210 http://www.yso.fi/onto/koko/p97744 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5344 http://www.yso.fi/onto/koko/p5865
+http://www.yso.fi/onto/tero/t33215 http://www.yso.fi/onto/koko/p97745 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5342 http://www.yso.fi/onto/koko/p32067
+http://www.yso.fi/onto/tero/t33213 http://www.yso.fi/onto/koko/p97746 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5343 http://www.yso.fi/onto/koko/p2526
+http://www.yso.fi/onto/tero/t33214 http://www.yso.fi/onto/koko/p97747 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5348 http://www.yso.fi/onto/koko/p33303
 http://www.yso.fi/onto/kauno/p3782 http://www.yso.fi/onto/koko/p5649
+http://www.yso.fi/onto/tero/t33219 http://www.yso.fi/onto/koko/p97748 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3783 http://www.yso.fi/onto/koko/p31699
 http://www.yso.fi/onto/tero/p5349 http://www.yso.fi/onto/koko/p33853
 http://www.yso.fi/onto/tero/p5346 http://www.yso.fi/onto/koko/p31053
 http://www.yso.fi/onto/kauno/p3780 http://www.yso.fi/onto/koko/p30514
+http://www.yso.fi/onto/tero/t33217 http://www.yso.fi/onto/koko/p97749 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3781 http://www.yso.fi/onto/koko/p33881
 http://www.yso.fi/onto/tero/p5347 http://www.yso.fi/onto/koko/p2737
+http://www.yso.fi/onto/tero/t33218 http://www.yso.fi/onto/koko/p97750 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3786 http://www.yso.fi/onto/koko/p3886
 http://www.yso.fi/onto/kauno/p3787 http://www.yso.fi/onto/koko/p9729
 http://www.yso.fi/onto/kauno/p3784 http://www.yso.fi/onto/koko/p50413
 http://www.yso.fi/onto/kauno/p3785 http://www.yso.fi/onto/koko/p50406
 http://www.yso.fi/onto/kauno/p3779 http://www.yso.fi/onto/koko/p3575
+http://www.yso.fi/onto/tero/t33222 http://www.yso.fi/onto/koko/p97751 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5330 http://www.yso.fi/onto/koko/p8656
+http://www.yso.fi/onto/tero/t33223 http://www.yso.fi/onto/koko/p97752 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3777 http://www.yso.fi/onto/koko/p30721
+http://www.yso.fi/onto/tero/t33220 http://www.yso.fi/onto/koko/p97753 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33221 http://www.yso.fi/onto/koko/p97754 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5333 http://www.yso.fi/onto/koko/p2398
+http://www.yso.fi/onto/tero/t33226 http://www.yso.fi/onto/koko/p97755 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5334 http://www.yso.fi/onto/koko/p5870
+http://www.yso.fi/onto/tero/t33227 http://www.yso.fi/onto/koko/p97756 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5331 http://www.yso.fi/onto/koko/p36100
+http://www.yso.fi/onto/tero/t33224 http://www.yso.fi/onto/koko/p97757 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5332 http://www.yso.fi/onto/koko/p36504
+http://www.yso.fi/onto/tero/t33225 http://www.yso.fi/onto/koko/p97758 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3771 http://www.yso.fi/onto/koko/p6041
 http://www.yso.fi/onto/tero/p5337 http://www.yso.fi/onto/koko/p36356
 http://www.yso.fi/onto/tero/p5338 http://www.yso.fi/onto/koko/p36428
 http://www.yso.fi/onto/kauno/p3772 http://www.yso.fi/onto/koko/p30600
 http://www.yso.fi/onto/tero/p5335 http://www.yso.fi/onto/koko/p31778
+http://www.yso.fi/onto/tero/t33228 http://www.yso.fi/onto/koko/p97759 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5336 http://www.yso.fi/onto/koko/p7329
 http://www.yso.fi/onto/kauno/p3770 http://www.yso.fi/onto/koko/p32053
+http://www.yso.fi/onto/tero/t33229 http://www.yso.fi/onto/koko/p97760 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3775 http://www.yso.fi/onto/koko/p18580
 http://www.yso.fi/onto/kauno/p3776 http://www.yso.fi/onto/koko/p32717
 http://www.yso.fi/onto/kauno/p3773 http://www.yso.fi/onto/koko/p15036
@@ -70968,18 +71086,27 @@ http://www.yso.fi/onto/tero/p5339 http://www.yso.fi/onto/koko/p35938
 http://www.yso.fi/onto/kauno/p3774 http://www.yso.fi/onto/koko/p50249
 http://www.yso.fi/onto/muso/p68021 http://www.yso.fi/onto/koko/p49122
 http://www.yso.fi/onto/kauno/p3768 http://www.yso.fi/onto/koko/p72441
+http://www.yso.fi/onto/tero/t33233 http://www.yso.fi/onto/koko/p97761 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3769 http://www.yso.fi/onto/koko/p50776
+http://www.yso.fi/onto/tero/t33234 http://www.yso.fi/onto/koko/p97762 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3766 http://www.yso.fi/onto/koko/p4659
+http://www.yso.fi/onto/tero/t33231 http://www.yso.fi/onto/koko/p97763 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3767 http://www.yso.fi/onto/koko/p9237
+http://www.yso.fi/onto/tero/t33232 http://www.yso.fi/onto/koko/p97764 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5322 http://www.yso.fi/onto/koko/p17745
+http://www.yso.fi/onto/tero/t33237 http://www.yso.fi/onto/koko/p97765 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5323 http://www.yso.fi/onto/koko/p35057
+http://www.yso.fi/onto/tero/t33238 http://www.yso.fi/onto/koko/p97766 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5320 http://www.yso.fi/onto/koko/p33641
+http://www.yso.fi/onto/tero/t33235 http://www.yso.fi/onto/koko/p97767 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5321 http://www.yso.fi/onto/koko/p33602
+http://www.yso.fi/onto/tero/t33236 http://www.yso.fi/onto/koko/p97768 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5326 http://www.yso.fi/onto/koko/p15076
 http://www.yso.fi/onto/kauno/p3760 http://www.yso.fi/onto/koko/p31111
 http://www.yso.fi/onto/kauno/p3761 http://www.yso.fi/onto/koko/p50718
 http://www.yso.fi/onto/tero/p5327 http://www.yso.fi/onto/koko/p36556
 http://www.yso.fi/onto/tero/p5324 http://www.yso.fi/onto/koko/p25335
+http://www.yso.fi/onto/tero/t33239 http://www.yso.fi/onto/koko/p97769 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p5325 http://www.yso.fi/onto/koko/p31445
 http://www.yso.fi/onto/kauno/p3764 http://www.yso.fi/onto/koko/p50742
 http://www.yso.fi/onto/kauno/p3765 http://www.yso.fi/onto/koko/p13698
@@ -70987,6 +71114,7 @@ http://www.yso.fi/onto/tero/p5328 http://www.yso.fi/onto/koko/p5970
 http://www.yso.fi/onto/kauno/p3762 http://www.yso.fi/onto/koko/p1238
 http://www.yso.fi/onto/kauno/p3763 http://www.yso.fi/onto/koko/p50735
 http://www.yso.fi/onto/tero/p5329 http://www.yso.fi/onto/koko/p31506
+http://www.yso.fi/onto/tero/t33230 http://www.yso.fi/onto/koko/p97770 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p3878 http://www.yso.fi/onto/koko/p5200
 http://www.yso.fi/onto/kauno/p3879 http://www.yso.fi/onto/koko/p71502
 http://www.yso.fi/onto/kauno/p3876 http://www.yso.fi/onto/koko/p50731
@@ -76885,6 +77013,7 @@ http://www.yso.fi/onto/tero/p26083 http://www.yso.fi/onto/koko/p58252
 http://www.yso.fi/onto/tero/p26080 http://www.yso.fi/onto/koko/p57457
 http://www.yso.fi/onto/tero/p26081 http://www.yso.fi/onto/koko/p59503
 http://www.yso.fi/onto/tero/p26084 http://www.yso.fi/onto/koko/p63355
+http://www.yso.fi/onto/tero/p26085 http://www.yso.fi/onto/koko/p97772 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/p26079 http://www.yso.fi/onto/koko/p55701
 http://www.yso.fi/onto/tero/p26077 http://www.yso.fi/onto/koko/p57973
 http://www.yso.fi/onto/tero/p26078 http://www.yso.fi/onto/koko/p62806
@@ -80556,6 +80685,10 @@ http://www.yso.fi/onto/mero/m11178 http://www.yso.fi/onto/koko/p90970
 http://www.yso.fi/onto/mero/m11179 http://www.yso.fi/onto/koko/p90972
 http://www.yso.fi/onto/mero/m11176 http://www.yso.fi/onto/koko/p90967
 http://www.yso.fi/onto/mero/m11177 http://www.yso.fi/onto/koko/p90969
+http://www.yso.fi/onto/tero/t33178 http://www.yso.fi/onto/koko/p81204
+http://www.yso.fi/onto/tero/t33179 http://www.yso.fi/onto/koko/p4689
+http://www.yso.fi/onto/tero/t33176 http://www.yso.fi/onto/koko/p97773 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33177 http://www.yso.fi/onto/koko/p97774 2026-12-11T12:59:34
 http://www.yso.fi/onto/mero/m11181 http://www.yso.fi/onto/koko/p90891
 http://www.yso.fi/onto/mero/m11182 http://www.yso.fi/onto/koko/p90893
 http://www.yso.fi/onto/mero/m11180 http://www.yso.fi/onto/koko/p90890
@@ -80568,11 +80701,16 @@ http://www.yso.fi/onto/mero/m11187 http://www.yso.fi/onto/koko/p90889
 http://www.yso.fi/onto/mero/m11188 http://www.yso.fi/onto/koko/p90872
 http://www.yso.fi/onto/tero/t33170 http://www.yso.fi/onto/koko/p89646
 http://www.yso.fi/onto/tero/t33171 http://www.yso.fi/onto/koko/p87479
+http://www.yso.fi/onto/tero/t33174 http://www.yso.fi/onto/koko/p6532
+http://www.yso.fi/onto/tero/t33175 http://www.yso.fi/onto/koko/p97775 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38299 http://www.yso.fi/onto/koko/p84643 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38297 http://www.yso.fi/onto/koko/p84631 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33189 http://www.yso.fi/onto/koko/p97776 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38298 http://www.yso.fi/onto/koko/p84633 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38295 http://www.yso.fi/onto/koko/p84638 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33187 http://www.yso.fi/onto/koko/p97777 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38296 http://www.yso.fi/onto/koko/p84630 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33188 http://www.yso.fi/onto/koko/p97778 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38293 http://www.yso.fi/onto/koko/p84656 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38294 http://www.yso.fi/onto/koko/p84635 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38291 http://www.yso.fi/onto/koko/p84660 2019-02-02T00:00:00
@@ -80588,12 +80726,21 @@ http://www.yso.fi/onto/mero/m11154 http://www.yso.fi/onto/koko/p91033
 http://www.yso.fi/onto/mero/m11155 http://www.yso.fi/onto/koko/p91034
 http://www.yso.fi/onto/mero/m11158 http://www.yso.fi/onto/koko/p91027
 http://www.yso.fi/onto/mero/m11159 http://www.yso.fi/onto/koko/p91029
+http://www.yso.fi/onto/tero/t33181 http://www.yso.fi/onto/koko/p97779 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33182 http://www.yso.fi/onto/koko/p97780 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33180 http://www.yso.fi/onto/koko/p97781 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33185 http://www.yso.fi/onto/koko/p97782 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33186 http://www.yso.fi/onto/koko/p97783 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38288 http://www.yso.fi/onto/koko/p84484 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33183 http://www.yso.fi/onto/koko/p97784 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38289 http://www.yso.fi/onto/koko/p86022 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33184 http://www.yso.fi/onto/koko/p97785 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38286 http://www.yso.fi/onto/koko/p84481 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38287 http://www.yso.fi/onto/koko/p84482 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38284 http://www.yso.fi/onto/koko/p84473 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33198 http://www.yso.fi/onto/koko/p97786 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38285 http://www.yso.fi/onto/koko/p86021 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33199 http://www.yso.fi/onto/koko/p97787 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38282 http://www.yso.fi/onto/koko/p84476 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38283 http://www.yso.fi/onto/koko/p84479 2019-02-02T00:00:00
 http://www.yso.fi/onto/yso/p38280 http://www.yso.fi/onto/koko/p84500 2019-02-02T00:00:00
@@ -80608,10 +80755,18 @@ http://www.yso.fi/onto/mero/m11168 http://www.yso.fi/onto/koko/p90935
 http://www.yso.fi/onto/mero/m11165 http://www.yso.fi/onto/koko/p90942
 http://www.yso.fi/onto/mero/m11166 http://www.yso.fi/onto/koko/p90945
 http://www.yso.fi/onto/mero/m11169 http://www.yso.fi/onto/koko/p90936
+http://www.yso.fi/onto/tero/t33192 http://www.yso.fi/onto/koko/p97788 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33193 http://www.yso.fi/onto/koko/p97789 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33190 http://www.yso.fi/onto/koko/p97790 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/t33191 http://www.yso.fi/onto/koko/p97791 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38279 http://www.yso.fi/onto/koko/p84459 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33196 http://www.yso.fi/onto/koko/p97792 2026-12-11T12:59:34
 http://www.yso.fi/onto/tero/D019380 http://www.yso.fi/onto/koko/p53699
+http://www.yso.fi/onto/tero/t33197 http://www.yso.fi/onto/koko/p97793 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38277 http://www.yso.fi/onto/koko/p76653 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33194 http://www.yso.fi/onto/koko/p97794 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p38278 http://www.yso.fi/onto/koko/p84452 2019-02-02T00:00:00
+http://www.yso.fi/onto/tero/t33195 http://www.yso.fi/onto/koko/p97795 2026-12-11T12:59:34
 http://www.yso.fi/onto/juho/p11633 http://www.yso.fi/onto/koko/p53934 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p11630 http://www.yso.fi/onto/koko/p60389 2012-10-15T00:00:00
 http://www.yso.fi/onto/juho/p11646 http://www.yso.fi/onto/koko/p33760 2012-10-15T00:00:00
@@ -100223,7 +100378,9 @@ http://www.yso.fi/onto/juho/p12484 http://www.yso.fi/onto/koko/p31559 2012-10-15
 http://www.yso.fi/onto/kauno/p732 http://www.yso.fi/onto/koko/p5897
 http://www.yso.fi/onto/kauno/p733 http://www.yso.fi/onto/koko/p71376
 http://www.yso.fi/onto/kauno/p730 http://www.yso.fi/onto/koko/p50133
+http://www.yso.fi/onto/tero/TTL3366 http://www.yso.fi/onto/koko/p5310
 http://www.yso.fi/onto/kauno/p731 http://www.yso.fi/onto/koko/p693
+http://www.yso.fi/onto/tero/TTL3365 http://www.yso.fi/onto/koko/p97796 2026-12-11T12:59:34
 http://www.yso.fi/onto/liito/p6847 http://www.yso.fi/onto/koko/p32629
 http://www.yso.fi/onto/tero/TTL3363 http://www.yso.fi/onto/koko/p57066
 http://www.yso.fi/onto/kauno/p738 http://www.yso.fi/onto/koko/p50078
@@ -100256,9 +100413,16 @@ http://www.yso.fi/onto/kauno/p702 http://www.yso.fi/onto/koko/p73125
 http://www.yso.fi/onto/kauno/p709 http://www.yso.fi/onto/koko/p50572
 http://www.yso.fi/onto/kauno/p710 http://www.yso.fi/onto/koko/p14048
 http://www.yso.fi/onto/kauno/p711 http://www.yso.fi/onto/koko/p51035
+http://www.yso.fi/onto/tero/TTL3388 http://www.yso.fi/onto/koko/p97797 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/TTL3389 http://www.yso.fi/onto/koko/p97798 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/TTL3386 http://www.yso.fi/onto/koko/p97799 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/TTL3387 http://www.yso.fi/onto/koko/p97800 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/TTL3384 http://www.yso.fi/onto/koko/p97801 2026-12-11T12:59:34
+http://www.yso.fi/onto/tero/TTL3385 http://www.yso.fi/onto/koko/p34536
 http://www.yso.fi/onto/kauno/p718 http://www.yso.fi/onto/koko/p37002
 http://www.yso.fi/onto/liito/p6867 http://www.yso.fi/onto/koko/p77851
 http://www.yso.fi/onto/kauno/p719 http://www.yso.fi/onto/koko/p31367
+http://www.yso.fi/onto/tero/TTL3372 http://www.yso.fi/onto/koko/p97802 2026-12-11T12:59:34
 http://www.yso.fi/onto/kauno/p716 http://www.yso.fi/onto/koko/p51020
 http://www.yso.fi/onto/kauno/p717 http://www.yso.fi/onto/koko/p35589
 http://www.yso.fi/onto/kauno/p714 http://www.yso.fi/onto/koko/p32361
@@ -100270,6 +100434,7 @@ http://www.yso.fi/onto/kauno/p721 http://www.yso.fi/onto/koko/p71374
 http://www.yso.fi/onto/kauno/p722 http://www.yso.fi/onto/koko/p6489
 http://www.yso.fi/onto/koko/p24884 http://www.yso.fi/onto/koko/p57442
 http://www.yso.fi/onto/kauno/p720 http://www.yso.fi/onto/koko/p50982
+http://www.yso.fi/onto/tero/TTL3373 http://www.yso.fi/onto/koko/p97803 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p11072 http://www.yso.fi/onto/koko/p25582
 http://www.yso.fi/onto/yso/p11073 http://www.yso.fi/onto/koko/p14523
 http://www.yso.fi/onto/yso/p11070 http://www.yso.fi/onto/koko/p31482
@@ -100290,8 +100455,10 @@ http://www.yso.fi/onto/yso/p11064 http://www.yso.fi/onto/koko/p16281
 http://www.yso.fi/onto/yso/p11083 http://www.yso.fi/onto/koko/p34567
 http://www.yso.fi/onto/yso/p11084 http://www.yso.fi/onto/koko/p3029
 http://www.yso.fi/onto/yso/p11081 http://www.yso.fi/onto/koko/p95552 2024-06-27T19:02:32
+http://www.yso.fi/onto/tero/TTL3391 http://www.yso.fi/onto/koko/p97804 2026-12-11T12:59:34
 http://www.yso.fi/onto/yso/p11082 http://www.yso.fi/onto/koko/p11252
 http://www.yso.fi/onto/yso/p11080 http://www.yso.fi/onto/koko/p6393
+http://www.yso.fi/onto/tero/TTL3390 http://www.yso.fi/onto/koko/p97805 2026-12-11T12:59:34
 http://www.yso.fi/onto/ttl/TTL831 http://www.yso.fi/onto/koko/p11767
 http://www.yso.fi/onto/ttl/TTL830 http://www.yso.fi/onto/koko/p4420
 http://www.yso.fi/onto/ttl/TTL836 http://www.yso.fi/onto/koko/p8228

@@ -8,7 +8,7 @@ http://www.yso.fi/onto/mero-meta/Concept ../Finto-data/vocabularies/liiko/mero-s
 http://www.yso.fi/onto/mao-meta/Concept ../Finto-data/vocabularies/maotao/maotao-skos.ttl
 http://www.yso.fi/onto/tao-meta/Concept ../Finto-data/vocabularies/maotao/maotao-skos.ttl
 http://www.yso.fi/onto/muso-meta/Concept ../Finto-data/vocabularies/muso/muso-tynkäraato.ttl
-http://www.yso.fi/onto/tero-meta/Concept ../Finto-data/vocabularies/tero/tero-skos-koko.ttl
+http://www.yso.fi/onto/tero-meta/Concept ../Finto-data/vocabularies/tero/tero-skos.ttl
 http://www.yso.fi/onto/valo-meta/Concept ../Finto-data/vocabularies/valo/valo-skos.ttl
 http://www.yso.fi/onto/tsr-meta/Concept ../Finto-data/vocabularies/tsr/tsr-skos.ttl
 http://www.yso.fi/onto/jupo-meta/Concept ../Finto-data/vocabularies/jupo/jupo-skos.ttl
